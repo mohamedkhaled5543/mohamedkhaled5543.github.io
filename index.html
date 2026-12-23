@@ -7,674 +7,620 @@
 <meta name="description" content="Mohamed Khaled Eissa — AI Engineer building Generative AI, LLM, RAG, agentic automation, machine learning and NLP systems. Final-year Computer Science student at Helwan National University, Cairo, Egypt.">
 <meta name="keywords" content="AI Engineer, Generative AI, LLMs, RAG, AI Agents, Machine Learning, NLP, LangChain, FastAPI, n8n, Mohamed Khaled">
 <meta name="author" content="Mohamed Khaled Eissa">
+<meta name="theme-color" content="#05070f">
+
 <link rel="canonical" href="https://mohamedkhaled5543.github.io/">
+<meta property="og:image" content="https://mohamedkhaled5543.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Khaled Eissa, AI Engineer">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohamed Khaled Eissa | AI Engineer">
 <meta property="og:description" content="Generative AI · LLMs · RAG · AI Agents · Machine Learning · NLP — systems that work, evaluated honestly.">
 <meta property="og:url" content="https://mohamedkhaled5543.github.io/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Mohamed Khaled Eissa">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mohamed Khaled Eissa | AI Engineer">
-<meta name="twitter:description" content="Generative AI, RAG, agentic automation, ML and NLP projects — every card linked to its source.">
-<meta name="theme-color" content="#050a0c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050a0c'/%3E%3Ctext x='8' y='43' font-family='Arial' font-size='31' font-weight='700' letter-spacing='-3' fill='%232dd4bf'%3Emk.%3C/text%3E%3C/svg%3E">
+<meta name="twitter:description" content="Generative AI · LLMs · RAG · AI Agents · Machine Learning · NLP — systems that work, evaluated honestly.">
+<meta name="twitter:image" content="https://mohamedkhaled5543.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070f'/%3E%3Ctext x='10' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%2322d3ee'%3Emk%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#050a0c; --bg2:#081216; --panel:rgba(13,26,31,.62); --panel2:rgba(16,34,40,.78);
-  --line:rgba(45,212,191,.18); --line-strong:rgba(45,212,191,.45);
-  --teal:#2dd4bf; --teal-dim:#0d9488; --gold:#d4af37;
-  --text:#e6f0f2; --muted:#9db8bc; --faint:#6b878d;
-  --rail:264px; --radius:18px;
-  --display:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.65;overflow-x:hidden}
-::selection{background:var(--teal);color:#04211c}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg2)}
-::-webkit-scrollbar-thumb{background:#134e4a;border-radius:6px}::-webkit-scrollbar-thumb:hover{background:var(--teal-dim)}
-a{color:var(--teal);text-decoration:none}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#04211c;padding:.6rem 1rem;z-index:99;font-weight:600}
-.skip:focus{left:0}
-/* ambient background */
-.ambient{position:fixed;inset:0;z-index:-2;background:
- radial-gradient(900px 520px at 85% -5%,rgba(45,212,191,.13),transparent 60%),
- radial-gradient(700px 500px at -10% 55%,rgba(13,148,136,.10),transparent 60%),
- radial-gradient(500px 340px at 60% 110%,rgba(212,175,55,.06),transparent 60%),
- linear-gradient(180deg,#050a0c,#04080a)}
-/* left rail */
-.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);z-index:50;display:flex;flex-direction:column;gap:2rem;
- padding:2.2rem 1.6rem;border-right:1px solid var(--line);background:rgba(5,10,12,.82);backdrop-filter:blur(14px)}
-.logo{font-family:var(--display);font-size:1.7rem;font-weight:700;letter-spacing:-.03em;color:var(--text)}
-.logo em{font-style:normal;color:var(--teal)}
-.rail .who{font-size:.82rem;color:var(--muted);line-height:1.5}
-.rail .who strong{color:var(--text);display:block;font-size:.95rem;letter-spacing:.04em}
-.rail nav{display:flex;flex-direction:column;gap:.25rem}
-.rail nav a{color:var(--muted);padding:.5rem .8rem;border-radius:10px;font-size:.95rem;border:1px solid transparent;transition:.25s}
-.rail nav a:hover{color:var(--text);border-color:var(--line);background:var(--panel)}
-.rail nav a.active{color:var(--teal);border-color:var(--line-strong);background:rgba(45,212,191,.08)}
-.rail-foot{margin-top:auto;font-size:.85rem;color:var(--faint);display:flex;flex-direction:column;gap:.4rem}
-.rail-foot a{color:var(--muted)}.rail-foot a:hover{color:var(--teal)}
-.status{display:inline-flex;align-items:center;gap:.5rem;color:var(--muted);font-size:.82rem}
-.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal)}
-main{margin-left:var(--rail)}
-section{padding:6rem clamp(1.4rem,5vw,4.5rem);max-width:1240px;margin:0 auto}
-.eyebrow{font-family:var(--display);letter-spacing:.32em;font-size:.78rem;color:var(--teal);text-transform:uppercase;margin-bottom:1rem}
-h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.02em}
-h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:1rem}
-.lede{color:var(--muted);max-width:68ch;font-size:1.05rem;margin-bottom:2.6rem}
-.chrome{background:linear-gradient(180deg,#ffffff 0%,#dbe7ea 34%,#8fa8ad 52%,#eef6f7 68%,#a9c0c4 100%);
- -webkit-background-clip:text;background-clip:text;color:transparent}
-/* hero */
-.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
-.hero-inner{position:relative;z-index:2}
-.hero .role{font-family:var(--display);letter-spacing:.34em;color:var(--teal);font-size:.85rem;text-transform:uppercase}
-.hero h1{font-size:clamp(3.2rem,9vw,7.2rem);font-weight:700;text-transform:uppercase;margin:.6rem 0 .4rem}
-.hero .domains{font-family:var(--display);font-size:clamp(1.05rem,2.4vw,1.5rem);color:#c7dadd}
-.hero .domains b{color:var(--teal);font-weight:600}
-.hero p.sub{color:var(--muted);max-width:62ch;margin:1.4rem 0 2.2rem;font-size:1.08rem}
-.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:3.2rem}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;
- border:1px solid var(--line-strong);color:var(--text);background:rgba(45,212,191,.07);transition:.25s}
-.btn:hover{background:rgba(45,212,191,.16);transform:translateY(-2px);box-shadow:0 10px 30px rgba(45,212,191,.18)}
-.btn.solid{background:var(--teal);color:#04211c;border-color:var(--teal)}
-.btn.solid:hover{background:#5eead4}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:920px}
-.metric{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(10px)}
-.metric .num{font-family:var(--display);font-size:1.9rem;font-weight:700;color:var(--teal)}
-.metric .lbl{font-size:.82rem;color:var(--muted);line-height:1.45}
-.scroll-hint{position:absolute;bottom:1.6rem;left:clamp(1.4rem,5vw,4.5rem);color:var(--faint);font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;z-index:2}
-/* filter chips */
-.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
-.chip{font-family:var(--display);cursor:pointer;background:var(--panel);color:var(--muted);border:1px solid var(--line);
- padding:.55rem 1.15rem;border-radius:999px;font-size:.92rem;transition:.25s}
-.chip:hover{color:var(--text);border-color:var(--line-strong)}
-.chip[aria-pressed="true"]{background:var(--teal);color:#04211c;border-color:var(--teal);font-weight:700}
-/* cards */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;
- backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:.85rem;transition:.3s;position:relative}
-.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
- background:linear-gradient(140deg,rgba(45,212,191,.5),transparent 40%,transparent 70%,rgba(212,175,55,.35));
- -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.3s}
-.card:hover{transform:translateY(-5px);border-color:var(--line-strong);box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px rgba(45,212,191,.12),0 0 34px rgba(45,212,191,.10)}
-.card:hover::before{opacity:1}
-.card.wide{grid-column:1/-1}
-.card-top{display:flex;justify-content:space-between;align-items:center}
-.kicker{font-family:var(--display);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
-.repo-link{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--text);transition:.25s}
-.repo-link:hover{background:var(--teal);color:#04211c;transform:rotate(45deg)}
-.card h3{font-size:1.45rem}
-.card p{color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto}
-.tags span{font-size:.78rem;color:#bfe9e2;border:1px solid var(--line);background:rgba(45,212,191,.06);padding:.24rem .65rem;border-radius:999px}
-.note{border-top:1px dashed var(--line);padding-top:.8rem}
-.note summary{cursor:pointer;color:var(--muted);font-size:.9rem;list-style:none}
-.note summary::-webkit-details-marker{display:none}
-.note summary::after{content:" +";color:var(--teal)}
-.note[open ] summary::after{content:" −"}
-.note p{margin-top:.6rem;font-size:.94rem}
-.card-cta{font-weight:600;font-size:.95rem}
-.card-cta:hover{text-decoration:underline}
-.hidden-card{display:none}
-/* EduPilot spotlight */
-.spotlight{background:linear-gradient(150deg,rgba(45,212,191,.13),rgba(13,26,31,.7) 45%,rgba(212,175,55,.08));
- border:1px solid var(--line-strong);border-radius:24px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden}
-.spotlight::after{content:"IN DEVELOPMENT";position:absolute;top:1.4rem;right:-2.6rem;transform:rotate(35deg);
- background:var(--gold);color:#231a02;font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.22em;padding:.4rem 3.2rem}
-.spotlight h2{margin-bottom:.6rem}
-.spotlight .role-line{color:var(--teal);font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin-bottom:1.2rem}
-.spotlight p{color:#c4d8da;max-width:74ch;margin-bottom:1rem}
-.spotlight .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.6rem 0}
-.spotlight .fact{background:rgba(5,10,12,.55);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
-.spotlight .fact strong{display:block;font-family:var(--display);color:var(--teal);font-size:1.05rem;margin-bottom:.3rem}
-.spotlight .fact span{color:var(--muted);font-size:.9rem}
-/* library */
-.lib-group{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);margin-bottom:1.3rem;overflow:hidden}
-.lib-group>summary{cursor:pointer;list-style:none;padding:1.4rem 1.7rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;
- font-family:var(--display);font-size:1.25rem;font-weight:600}
-.lib-group>summary::-webkit-details-marker{display:none}
-.lib-group>summary .count{color:var(--teal)}
-.lib-group>summary .toggle{color:var(--faint);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
-.lib-group[open ]>summary{border-bottom:1px solid var(--line)}
-.lib-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;padding:1.4rem}
-.lib-card{display:flex;flex-direction:column;gap:.35rem;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.25rem;
- background:rgba(8,18,22,.6);color:var(--text);transition:.25s}
-.lib-card:hover{border-color:var(--line-strong);transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.45)}
-.lib-repo{font-size:.78rem;color:var(--faint);font-family:ui-monospace,Menlo,Consolas,monospace}
-.lib-card strong{font-family:var(--display);font-size:1.08rem}
-.lib-desc{color:var(--muted);font-size:.92rem}
-.lib-stack{color:var(--teal);font-size:.8rem;margin-top:auto;padding-top:.4rem}
-/* about / skills */
-.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;align-items:start}
-.about-grid p{color:var(--muted);margin-bottom:1.1rem;font-size:1.04rem}
-.about-grid p strong{color:var(--text)}
-.mindset{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;color:#bfe9e2;white-space:pre-wrap}
-.mindset .gold{color:var(--gold)}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-bottom:2.4rem}
-.tier{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
-.tier h3{font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:.9rem}
-.tier.learning h3{color:var(--gold)}
-.tier p{color:var(--muted);font-size:.95rem}
-.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
-.skill{border:1px solid var(--line);border-radius:14px;background:rgba(8,18,22,.55);padding:1.1rem 1.3rem}
-.skill summary{cursor:pointer;list-style:none;font-family:var(--display);font-weight:600}
-.skill summary::-webkit-details-marker{display:none}
-.skill summary span{display:block;color:var(--faint);font-family:var(--body);font-weight:400;font-size:.85rem;margin-top:.2rem}
-.skill p{color:var(--muted);font-size:.93rem;margin-top:.7rem}
-/* timeline */
-.timeline{position:relative;padding-left:2rem}
-.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
- background:linear-gradient(180deg,var(--teal),rgba(45,212,191,.15),var(--gold))}
-.t-item{position:relative;padding:0 0 2.2rem}
-.t-item::before{content:"";position:absolute;left:-2rem;top:7px;width:16px;height:16px;border-radius:50%;
- background:var(--bg);border:3px solid var(--teal);box-shadow:0 0 12px rgba(45,212,191,.6)}
-.t-item .when{font-family:var(--display);font-size:.76rem;letter-spacing:.26em;text-transform:uppercase;color:var(--teal)}
-.t-item h3{font-size:1.3rem;margin:.35rem 0 .5rem}
-.t-item p{color:var(--muted);max-width:76ch;margin-bottom:.6rem}
-.t-item .badge{display:inline-block;border:1px solid rgba(212,175,55,.5);color:var(--gold);border-radius:999px;padding:.25rem .8rem;font-size:.82rem}
-/* contact / footer */
-.contact-box{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(2.2rem,5vw,3.6rem)}
-.contact-box h2{margin-bottom:.8rem}
-.contact-box p{color:var(--muted);max-width:56ch;margin:0 auto 2rem}
-.email-big{font-family:var(--display);font-size:clamp(1.05rem,3vw,1.6rem);font-weight:600;word-break:break-all}
-footer{border-top:1px solid var(--line);padding:2.4rem clamp(1.4rem,5vw,4.5rem);max-width:1240px;margin:0 auto;
- display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--faint);font-size:.9rem}
-footer nav{display:flex;gap:1.3rem;flex-wrap:wrap}
-footer a{color:var(--muted)}footer a:hover{color:var(--teal)}
-/* reveal */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}
- .reveal{opacity:1;transform:none;transition:none}
- .card,.btn,.lib-card,.repo-link{transition:none}
-}
-/* responsive */
-@media (max-width:1020px){
- .rail{inset:0 0 auto 0;width:auto;flex-direction:row;align-items:center;gap:1.2rem;padding:.9rem 1.2rem;
-  border-right:none;border-bottom:1px solid var(--line)}
- .rail .who,.rail-foot{display:none}
- .rail nav{flex-direction:row;overflow-x:auto;gap:.15rem;scrollbar-width:none}
- .rail nav a{white-space:nowrap;padding:.45rem .7rem;font-size:.88rem}
- main{margin-left:0;padding-top:64px}
- .hero{min-height:calc(100vh - 64px)}
-}
-@media (max-width:760px){
- section{padding:4rem 1.25rem}
- .grid,.lib-grid,.skill-grid,.tiers,.about-grid,.spotlight .facts{grid-template-columns:1fr}
- .metrics{grid-template-columns:repeat(2,1fr)}
- .card.wide{grid-column:auto}
- .spotlight::after{display:none}
-}
-
-/* --- CV actions --- */
-.btn.cv{background:var(--gold);border-color:var(--gold);color:#1a1505}
-.btn.cv:hover{background:#e6c65a;box-shadow:0 10px 30px rgba(212,175,55,.24)}
-.btn.cv-line{background:rgba(212,175,55,.08);border-color:rgba(212,175,55,.45);color:#f0dfa6}
-.btn.cv-line:hover{background:rgba(212,175,55,.18);box-shadow:0 10px 30px rgba(212,175,55,.18)}
-.cv-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin:-2rem 0 3.2rem}
-.cv-strip .cv-label{font-family:var(--display);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-right:.3rem}
-.rail-foot .cv-rail{display:flex;flex-direction:column;gap:.35rem;padding-bottom:.7rem;margin-bottom:.3rem;border-bottom:1px solid var(--line)}
-.rail-foot .cv-rail a{color:#f0dfa6;font-weight:600}
-.rail-foot .cv-rail a:hover{color:var(--gold)}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="ambient" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
+<div class="bg-layer" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="hero-canvas" aria-hidden="true"></canvas>
 
-<header class="rail">
-  <a class="logo" href="#home" aria-label="Mohamed Khaled — home">mk<em>.</em></a>
-  <p class="who"><strong>MOHAMED KHALED</strong>AI Engineer · Cairo, Egypt<br>Helwan National University · 2027</p>
-  <nav aria-label="Primary">
-    <a href="#home">Home</a>
-    <a href="#work">Flagship Work</a>
-    <a href="#edupilot">EduPilot AI</a>
-    <a href="#library">ML &amp; NLP Library</a>
-    <a href="#about">About</a>
-    <a href="#expertise">Skills</a>
-    <a href="#journey">Journey</a>
+<div class="scroll-progress" id="scroll-progress"></div>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="Mohamed Khaled Eissa, back to top">
+    <span class="mark">mk</span>
+    <span>Mohamed Khaled<span class="dot">.</span></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#terminal">Terminal</a>
     <a href="#contact">Contact</a>
   </nav>
-  <div class="rail-foot">
-    <div class="cv-rail">
-      <a href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" target="_blank" rel="noopener">View CV ↗</a>
-      <a href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV ↓</a>
-    </div>
-    <span class="status">Open to AI engineering opportunities</span>
-    <a href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
-    <a href="mailto:mohamedeissa651@gmail.com">mohamedeissa651@gmail.com</a>
+  <div class="topbar-actions">
+    <a class="btn btn-glass btn-sm" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
   </div>
 </header>
-
 <main id="main">
-<!-- HERO -->
-<section class="hero" id="home" aria-label="Introduction">
-  <canvas id="neural" aria-hidden="true"></canvas>
-  <div class="hero-inner">
-    <p class="role">AI Engineer · Generative AI · Automation</p>
-    <h1><span class="chrome">Mohamed<br>Khaled</span></h1>
-    <p class="domains"><b>Generative AI</b> · <b>LLMs</b> · <b>RAG</b> · <b>AI Agents</b> · Machine Learning · NLP</p>
-    <p class="sub">From language models to systems that work. I'm Mohamed Khaled — I build AI applications that connect knowledge, models and tools to solve practical problems. Built with purpose. Evaluated honestly.</p>
-    <div class="cta-row">
-      <a class="btn solid" href="#work">Explore my work ↓</a>
-      <a class="btn" href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">GitHub ↗</a>
-      <a class="btn" href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn" href="mailto:mohamedeissa651@gmail.com">Email me</a>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="status-pill"><i></i> Open to AI engineering opportunities</p>
+        <h1>Mohamed Khaled<span class="line-2">Eissa</span></h1>
+        <p class="role-line">
+          <span class="prefix">//</span>
+          <span class="role-slot" id="role-rotator" aria-live="off">AI Engineer</span>
+          <span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="pitch">From language models to systems that work. I'm Mohamed Khaled — I build AI applications that connect knowledge, models and tools to solve practical problems. Built with purpose. Evaluated honestly.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">Explore Projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn-glass" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-glass" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>Cairo, Egypt</b></span>
+          <span>Helwan National University · <b>2027</b></span>
+          <span>Generative AI · RAG · Agents</span>
+        </div>
+      </div>
+      <aside class="hero-panel glass" aria-label="At a glance">
+        <div class="panel-head">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>system.status</span>
+        </div>
+        <div class="panel-body">
+          <div class="panel-row"><span>focus</span><b class="accent">LLM systems · RAG · agents</b></div>
+          <div class="panel-row"><span>stack</span><b>Python · FastAPI · LangChain · FAISS</b></div>
+          <div class="panel-row"><span>based</span><b>Cairo, Egypt</b></div>
+          <div class="panel-row"><span>degree</span><b>B.Sc. Computer Science · 2027</b></div>
+          <div class="panel-row"><span>status</span><b class="accent">open to opportunities</b></div>
+          <div class="panel-term">
+            <span class="prompt">$</span> <code id="hero-typing"></code><span class="caret" aria-hidden="true"></span>
+          </div>
+        </div>
+      </aside>
     </div>
-    <div class="cv-strip">
-      <span class="cv-label">CV · one page, PDF</span>
-      <a class="btn cv" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" target="_blank" rel="noopener">View CV ↗</a>
-      <a class="btn cv-line" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV ↓</a>
+    <div class="stat-grid">
+      <div class="stat reveal d0"><b>13</b><span>projects showcased, each linked to its source</span></div>
+      <div class="stat reveal d1"><b>10+</b><span>hands-on AI projects built across ML, DL, CV, NLP &amp; RAG</span></div>
+      <div class="stat reveal d2"><b>2×</b><span>selected · Deloitte NextStep Mentorship &amp; Sprints Agentic AI</span></div>
+      <div class="stat reveal d3"><b>2nd</b><span>top performer · Tips Hindawi Edrak for AI, from 1,000+ applicants</span></div>
     </div>
-    <div class="metrics" aria-label="Highlights">
-      <div class="metric"><div class="num"><span data-count="13">13</span></div><div class="lbl">projects showcased, each linked to its source</div></div>
-      <div class="metric"><div class="num"><span data-count="10">10</span>+</div><div class="lbl">hands-on AI projects built across ML, DL, CV, NLP &amp; RAG</div></div>
-      <div class="metric"><div class="num">2×</div><div class="lbl">selected · Deloitte NextStep Mentorship &amp; Sprints Agentic AI</div></div>
-      <div class="metric"><div class="num">2nd</div><div class="lbl">top performer · Tips Hindawi Edrak for AI, from 1,000+ applicants</div></div>
-    </div>
-  </div>
-  <p class="scroll-hint" aria-hidden="true">Scroll to explore ↓</p>
-</section>
-
-<!-- FLAGSHIP -->
-<section id="work" aria-label="Flagship projects">
-  <p class="eyebrow">01 · Flagship Projects</p>
-  <h2>Practical problems.<br><span class="chrome">Engineered solutions.</span></h2>
-  <p class="lede">Projects in Generative AI, workflow automation, NLP, applied machine learning, reinforcement learning and backend engineering — including my graduation project, clearly marked while it is in development. Explore the implementation and engineering decisions behind each one.</p>
-  <div class="chips" role="group" aria-label="Filter projects by domain">
-    <button class="chip" data-filter="all" aria-pressed="true">All work · 13</button>
-    <button class="chip" data-filter="generative" aria-pressed="false">Generative AI</button>
-    <button class="chip" data-filter="automation" aria-pressed="false">Automation</button>
-    <button class="chip" data-filter="ml" aria-pressed="false">Machine Learning</button>
-    <button class="chip" data-filter="backend" aria-pressed="false">Backend</button>
-  </div>
-  <div class="grid" id="flagship-grid">
-<article class="card reveal wide" data-category="generative">
-<div class="card-top"><span class="kicker">Flagship · Generative AI</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/CampaignForge" target="_blank" rel="noopener" aria-label="CampaignForge AI repository on GitHub">↗</a></div>
-<h3>CampaignForge AI</h3><p>A product brief. A complete campaign. Turns a product brief into a marketing strategy, multiple creative directions, Instagram and TikTok content, and an AI-generated advertising image. Retrieval from a marketing knowledge base keeps the strategy grounded, while a shared campaign state connects every stage.</p>
-<div class="tags"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>RAG</span><span>FAISS</span><span>Gemini</span><span>Pydantic</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>I worked on model integration, the backend, knowledge-source connections, debugging and application optimization. The repository combines MiniLM embeddings and FAISS retrieval with structured LLM outputs, Pydantic validation, Mistral-Nemo / Gemini providers and a Docker-ready application.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/CampaignForge" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="automation">
-<div class="card-top"><span class="kicker">Automation</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/smart-hotel-operations-automation" target="_blank" rel="noopener" aria-label="Smart Hotel Operations repository on GitHub">↗</a></div>
-<h3>Smart Hotel Operations</h3><p>Five connected n8n workflows for reservations, room status, checkout, payment recording and daily reports. Deterministic rules where predictability matters.</p>
-<div class="tags"><span>n8n</span><span>Google Sheets</span><span>JavaScript</span><span>Gmail</span><span>Telegram</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built and connected the operational workflows: date-overlap availability checks, multi-room reservations, checkout validation, duplicate-payment protection and housekeeping notifications. Google Sheets is the prototype data layer. This is business-rule automation, not a live payment gateway or a claim of production hotel adoption.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/smart-hotel-operations-automation" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="automation">
-<div class="card-top"><span class="kicker">AI Automation</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/ai-customer-support-automation" target="_blank" rel="noopener" aria-label="AI Customer Support repository on GitHub">↗</a></div>
-<h3>AI Customer Support</h3><p>Connected intake, support and error-handling workflows that turn incoming emails into structured requests, routed actions and customer replies.</p>
-<div class="tags"><span>n8n</span><span>OpenRouter</span><span>LLMs</span><span>Gmail</span><span>Google Sheets</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built the workflow design and integrations: JavaScript input validation, LLM classification with a structured output parser, request-type routing, operational logging, inquiry responses and Telegram alerts. A dedicated error workflow makes failures visible rather than silent.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/ai-customer-support-automation" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="automation">
-<div class="card-top"><span class="kicker">Tool-Using Agent</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/ai-order-cancellation-agent" target="_blank" rel="noopener" aria-label="Order Cancellation Agent repository on GitHub">↗</a></div>
-<h3>Order Cancellation Agent</h3><p>A Telegram agent that checks order and payment status, asks for customer confirmation, then rechecks eligibility before updating the order.</p>
-<div class="tags"><span>n8n</span><span>PostgreSQL</span><span>OpenRouter</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built an agent workflow separating conversation from deterministic cancellation rules, with PostgreSQL conversation memory, Google Sheets order records and a dedicated eligibility-check workflow.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/ai-order-cancellation-agent" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="ml">
-<div class="card-top"><span class="kicker">Machine Learning · RL</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/adaptive-energy-management" target="_blank" rel="noopener" aria-label="Adaptive Energy Management repository on GitHub">↗</a></div>
-<h3>Adaptive Energy Management</h3><p>Multi-agent reinforcement learning for adaptive energy management with battery storage. The improved MAPPO model serves 99.6% of synthetic evening-outage demand (5-seed mean), with the original model kept as baseline and 144 passing tests.</p>
-<div class="tags"><span>Python</span><span>Reinforcement Learning</span><span>MAPPO</span><span>Multi-Agent Systems</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Baselines preserved, results measured across seeds, and claims tied to evidence: the original MAPPO stays in the repo as the comparison point instead of being overwritten by the improved model.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/adaptive-energy-management" target="_blank" rel="noopener">View repository →</a>
-</article>
+    <a class="scroll-cue" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
   </div>
 </section>
-
-<!-- EDUPILOT -->
-<section id="edupilot" aria-label="EduPilot AI graduation project">
-  <div class="spotlight reveal" data-category="generative">
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">01 · About</p>
+      <h2 class="section-title">Curious by nature. <em>An engineer by practice.</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I'm Mohamed Khaled Hassan — Eissa is my nickname — a final-year Computer Science student at Helwan National University in Egypt, working toward a career in AI engineering.</p>
+        <p>I enjoy taking an idea beyond a notebook: designing the workflow, connecting models and tools, building the API, and making the result usable. My interests span Generative AI, RAG, NLP, agentic systems, deep learning and AI backend development.</p>
+        <p>My approach is simple: use AI where understanding and generation help. Use explicit rules where correctness needs to be predictable. Evaluate honestly, then improve.</p>
+        <p class="about-stack">Core stack: Python · LangChain · FastAPI · FAISS · n8n · PostgreSQL</p>
+      </div>
+      <div class="code-card reveal d1" aria-hidden="true">
+        <div class="cc-head"><i></i><i></i><i></i></div>
+        <span class="ln"><span class="cm"># build with intention</span></span>
+        <span class="ln"><span class="fn">understand</span>(problem)</span>
+        <span class="ln"><span class="fn">connect</span>(knowledge, tools)</span>
+        <span class="ln"><span class="fn">evaluate</span>(honestly)</span>
+        <span class="ln"><span class="fn">iterate</span>()</span>
+        <span class="ln"><span class="cm">// learn by building</span></span>
+        <span class="ln"><span class="st">▍</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">01 · Selected Work</p>
+      <h2 class="section-title">Practical problems. <em>Engineered solutions.</em></h2>
+      <p class="section-sub">Thirteen projects, every one linked to its source. Open a card for the problem, the architecture and what was actually built.</p>
+    </div>
+    <div class="spotlight reveal" id="edupilot">
+  <div class="spotlight-inner">
     <p class="eyebrow">Graduation Project · Spotlight</p>
-    <h2>EduPilot <span class="chrome">AI</span></h2>
-    <p class="role-line">Project Owner · AI &amp; RAG Team Member · In Active Development</p>
-    <p>A hybrid AI learning platform with two experiences in one product: a free <strong>Global AI Tutor</strong> for learners anywhere, and a subscription <strong>University Platform</strong> that connects students, instructors and course materials inside one intelligent system.</p>
-    <div class="facts">
-      <div class="fact"><strong>🌍 Global AI Tutor</strong><span>A free AI tutor for registered learners worldwide: explanations, study support and guided learning on any topic.</span></div>
-      <div class="fact"><strong>🎓 University AI Tutor</strong><span>An Arabic/English RAG tutor that answers from published course materials, with page citations and clear source labels.</span></div>
-      <div class="fact"><strong>📚 Smart Course Materials</strong><span>Course files are ingested, processed and indexed so the tutor can search them and ground every answer in the material.</span></div>
-      <div class="fact"><strong>📝 AI Quizzes &amp; Grading</strong><span>Instructor-approved quizzes with MCQ and True/False auto-grading, plus AI-suggested grading for short answers.</span></div>
-      <div class="fact"><strong>🗓️ Campus Operations</strong><span>Attendance, timetable and notifications keep students and instructors in sync inside the university.</span></div>
-      <div class="fact"><strong>📊 Analytics &amp; Insights</strong><span>Performance analytics and audit trails help instructors see progress, weak topics and activity at a glance.</span></div>
+    <h2>EduPilot AI</h2>
+    <p class="role">Project Owner · AI &amp; RAG Team Member · In Active Development</p>
+    <p class="lead">A hybrid AI learning platform with two experiences in one product: a free Global AI Tutor for learners anywhere, and a subscription University Platform that connects students, instructors and course materials inside one intelligent system.</p>
+    <div class="feature-grid">
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg></div><h4>Global AI Tutor</h4><p>A free AI tutor for registered learners worldwide: explanations, study support and guided learning on any topic.</p></div>
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9L12 4.2 21.5 9 12 13.8 2.5 9z"/><path d="M6.5 11.4V16c0 1.6 2.5 2.7 5.5 2.7s5.5-1.1 5.5-2.7v-4.6"/></svg></div><h4>University AI Tutor</h4><p>An Arabic/English RAG tutor that answers from published course materials, with page citations and clear source labels.</p></div>
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.6A2.6 2.6 0 016.6 3H19v18H6.6A2.6 2.6 0 014 18.4V5.6z"/><path d="M8.4 3v18"/></svg></div><h4>Smart Course Materials</h4><p>Course files are ingested, processed and indexed so the tutor can search them and ground every answer in the material.</p></div>
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="3.5" width="15" height="17" rx="2.4"/><path d="M8.6 9h6.8M8.6 13h6.8M8.6 17h3.4"/></svg></div><h4>AI Quizzes &amp; Grading</h4><p>Instructor-approved quizzes with MCQ and True/False auto-grading, plus AI-suggested grading for short answers.</p></div>
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="5" width="17.6" height="16" rx="2.4"/><path d="M3.2 10h17.6M8 2.6V6M16 2.6V6"/></svg></div><h4>Campus Operations</h4><p>Attendance, timetable and notifications keep students and instructors in sync inside the university.</p></div>
+      <div class="feature"><div class="fi"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M9.6 20V4.6M15.2 20v-6.2M20.4 20H3.2"/></svg></div><h4>Analytics &amp; Insights</h4><p>Performance analytics and audit trails help instructors see progress, weak topics and activity at a glance.</p></div>
     </div>
-    <p style="margin-bottom:1.6rem">Planned in later versions: a coding sandbox, AI-assisted team formation, and indoor campus navigation.</p>
-    <div class="tags" style="margin-bottom:1.6rem"><span>RAG</span><span>LLMs</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Next.js</span></div>
-    <a class="btn solid" href="https://github.com/EduPilotAI-Organization/EduPilot-AI" target="_blank" rel="noopener">Explore the organization repository ↗</a>
+    <div class="spotlight-foot">
+      <p class="planned">Planned in later versions: a coding sandbox, AI-assisted team formation, and indoor campus navigation.</p>
+      <div class="tech-row"><span class="tech">RAG</span><span class="tech">LLMs</span><span class="tech">FastAPI</span><span class="tech">PostgreSQL</span><span class="tech">pgvector</span><span class="tech">Next.js</span></div>
+      <a class="btn btn-glass btn-sm" href="https://github.com/EduPilotAI-Organization/EduPilot-AI" target="_blank" rel="noopener">Organization repository ↗</a>
+    </div>
+    <div class="diagram" data-diagram="edupilot" aria-label="EduPilot architecture diagram"></div>
+  </div>
+</div>
+    <div class="filters" id="project-filters" role="group" aria-label="Filter projects">
+      <button class="filter" data-filter="all" aria-pressed="true">All Projects<span class="count">12</span></button>
+      <button class="filter" data-filter="llm" aria-pressed="false">LLM &amp; RAG<span class="count">2</span></button>
+      <button class="filter" data-filter="agents" aria-pressed="false">AI Agents<span class="count">2</span></button>
+      <button class="filter" data-filter="automation" aria-pressed="false">Automation<span class="count">3</span></button>
+      <button class="filter" data-filter="ml" aria-pressed="false">AI &amp; Machine Learning<span class="count">6</span></button>
+      <button class="filter" data-filter="rl" aria-pressed="false">Reinforcement Learning<span class="count">1</span></button>
+      <button class="filter" data-filter="engineering" aria-pressed="false">Software Engineering<span class="count">2</span></button>
+    </div>
+    <div class="project-grid" id="project-grid">
+      <button class="pcard reveal" data-project="campaignforge" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Flagship</span><span>Generative AI</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>CampaignForge AI</h3>
+        <p class="tagline">A product brief. A complete campaign.</p>
+        <p>Turns a product brief into a marketing strategy, multiple creative directions, Instagram and TikTok content, and an AI-generated advertising image. Retrieval from a marketing knowledge base keeps the strategy grounded, while a shared campaign state connects every stage.</p>
+        <span class="tech-row"><span class="tech">Python</span><span class="tech">FastAPI</span><span class="tech">LangChain</span><span class="tech">RAG</span><span class="tech">FAISS</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="hotel-ops" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Automation</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Smart Hotel Operations</h3>
+        <p class="tagline">Five connected workflows, one operations desk.</p>
+        <p>Five connected n8n workflows for reservations, room status, checkout, payment recording and daily reports. Deterministic rules where predictability matters.</p>
+        <span class="tech-row"><span class="tech">n8n</span><span class="tech">Google Sheets</span><span class="tech">JavaScript</span><span class="tech">Gmail</span><span class="tech">Telegram</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="customer-support" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>AI Automation</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>AI Customer Support</h3>
+        <p class="tagline">From inbox noise to routed requests.</p>
+        <p>Connected intake, support and error-handling workflows that turn incoming emails into structured requests, routed actions and customer replies.</p>
+        <span class="tech-row"><span class="tech">n8n</span><span class="tech">OpenRouter</span><span class="tech">LLMs</span><span class="tech">Gmail</span><span class="tech">Google Sheets</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="cancellation-agent" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Tool-Using Agent</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Order Cancellation Agent</h3>
+        <p class="tagline">A conversation that ends in a correct state change.</p>
+        <p>A Telegram agent that checks order and payment status, asks for customer confirmation, then rechecks eligibility before updating the order.</p>
+        <span class="tech-row"><span class="tech">n8n</span><span class="tech">PostgreSQL</span><span class="tech">OpenRouter</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="adaptive-energy" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Machine Learning · RL</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Adaptive Energy Management</h3>
+        <p class="tagline">Two agents, one battery, measured honestly.</p>
+        <p>Multi-agent reinforcement learning for adaptive energy management with battery storage. The improved MAPPO model serves 99.6% of synthetic evening-outage demand (5-seed mean), with the original model kept as baseline and 144 passing tests.</p>
+        <span class="tech-row"><span class="tech">Python</span><span class="tech">Reinforcement Learning</span><span class="tech">MAPPO</span><span class="tech">Multi-Agent Systems</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="bilingual-rag" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>RAG + NLP</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Bilingual PDF Q&amp;A</h3>
+        <p class="tagline">Ask in Arabic or English. Get the page it came from.</p>
+        <p>Arabic and English questions, document-grounded answers. A financial-filing RAG application using multilingual embeddings, FAISS and Mistral-7B.</p>
+        <span class="tech-row"><span class="tech">Python</span><span class="tech">Streamlit</span><span class="tech">FAISS</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="network-detector" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Applied Machine Learning</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Network Attack Detector</h3>
+        <p class="tagline">A threshold you can move, and see what it costs.</p>
+        <p>Classifies network-flow records with Random Forest and XGBoost on UNSW-NB15. An adjustable threshold exposes the trade-off between missed attacks and false alarms.</p>
+        <span class="tech-row"><span class="tech">Scikit-learn</span><span class="tech">XGBoost</span><span class="tech">Streamlit</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="sentiment-api" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>NLP + API Engineering</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Sentiment Analysis API</h3>
+        <p class="tagline">A model behind a contract.</p>
+        <p>A FastAPI service that cleans review text, applies a saved TF-IDF vectorizer and returns sentiment with model confidence. A separate Streamlit client calls the API.</p>
+        <span class="tech-row"><span class="tech">FastAPI</span><span class="tech">TF-IDF</span><span class="tech">Scikit-learn</span><span class="tech">Streamlit</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="energy-predictor" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>ML From First Principles</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Energy Consumption Predictor</h3>
+        <p class="tagline">The library model and the one written by hand.</p>
+        <p>Compares scikit-learn linear regression with a from-scratch gradient-descent model for building energy consumption, with side-by-side predictions and convergence plots.</p>
+        <span class="tech-row"><span class="tech">NumPy</span><span class="tech">Gradient descent</span><span class="tech">Scikit-learn</span><span class="tech">Streamlit</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="car-price" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Applied Regression</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>Used Car Price Predictor</h3>
+        <p class="tagline">Eight thousand listings, one estimate.</p>
+        <p>A regression project using CarDekho listings, feature engineering and model comparison. A Streamlit app rebuilds the training features to estimate a used car's price in Indian rupees.</p>
+        <span class="tech-row"><span class="tech">Random Forest</span><span class="tech">Pandas</span><span class="tech">Feature engineering</span><span class="tech">Streamlit</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="news-classifier" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Explainable NLP</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>News Text Classification</h3>
+        <p class="tagline">Which words moved the prediction.</p>
+        <p>A Streamlit NLP application comparing Logistic Regression and Linear SVM on news text, with preprocessing, TF-IDF features and the words influencing each prediction.</p>
+        <span class="tech-row"><span class="tech">NLTK</span><span class="tech">TF-IDF</span><span class="tech">Linear SVM</span><span class="tech">Scikit-learn</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+      <button class="pcard reveal" data-project="ecommerce-api" aria-haspopup="dialog">
+        <span class="pcard-top"><span class="pcard-labels"><span>Team Backend Project</span></span><span class="pcard-open" aria-hidden="true">↗</span></span>
+        <h3>E-Commerce API</h3>
+        <p class="tagline">Stock that cannot be sold twice.</p>
+        <p>A Docker-ready e-commerce backend API with FastAPI, PostgreSQL, Redis caching and JWT authentication, built as a four-member DSC 306 group project.</p>
+        <span class="tech-row"><span class="tech">FastAPI</span><span class="tech">PostgreSQL</span><span class="tech">Redis</span><span class="tech">JWT</span></span>
+        <span class="pcard-open">Open project <span class="arw" aria-hidden="true">→</span></span>
+      </button>
+    </div>
+    <p class="empty-state" id="project-empty" hidden>No projects in this category yet.</p>
+
+    <div class="library">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 · ML &amp; NLP Library</p>
+        <h2 class="section-title">Every model. <em>One click away.</em></h2>
+        <p class="section-sub">The full Machine Learning and NLP collection. Open a section and pick any project — every card links straight to its repository.</p>
+      </div>
+      <details class="lib-group reveal">
+        <summary><span class="lib-ico"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><path d="M12 3v3.4M12 17.6V21M4.6 7.6l2.9 1.7M16.5 14.7l2.9 1.7M4.6 16.4l2.9-1.7M16.5 9.3l2.9-1.7"/></svg></span> Machine Learning Projects <span class="n">(10)</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="lib-items">
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/network-attack-detector" target="_blank" rel="noopener">
+            <span class="li-name">network-attack-detector <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">ML intrusion detection on UNSW-NB15; XGBoost at 0.837 test F1 and 0.96 attack recall, with a live Streamlit app.</span>
+            <span class="li-tech">Python · XGBoost · Streamlit</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/student-score-regression" target="_blank" rel="noopener">
+            <span class="li-name">student-score-regression <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Regression model comparison (Linear, Ridge, SVR, Random Forest) with preprocessing and tuning.</span>
+            <span class="li-tech">Python · Scikit-learn · Regression</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/loan-default-predictor" target="_blank" rel="noopener">
+            <span class="li-name">loan-default-predictor <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Calibrated decision-tree risk prediction at 96.5% accuracy with a Plotly Streamlit dashboard.</span>
+            <span class="li-tech">Python · Decision Trees · Plotly</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/energy-consumption-predictor" target="_blank" rel="noopener">
+            <span class="li-name">energy-consumption-predictor <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Sklearn Linear Regression benchmarked against a from-scratch gradient descent implementation.</span>
+            <span class="li-tech">Python · Linear Regression · Gradient Descent</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/car_price_model" target="_blank" rel="noopener">
+            <span class="li-name">car_price_model <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Used-car price prediction on 8K+ CarDekho listings; Random Forest R² 0.92 with a Streamlit app.</span>
+            <span class="li-tech">Python · Random Forest · Streamlit</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/car-price-predictor" target="_blank" rel="noopener">
+            <span class="li-name">car-price-predictor <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Streamlit prediction app serving a bundled model, scaler and encoder with joblib.</span>
+            <span class="li-tech">Python · Joblib · Streamlit</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/intern-ml" target="_blank" rel="noopener">
+            <span class="li-name">intern-ml <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Applied search ranking and discoverability notebooks on anonymized search data (FlyRank ML internship).</span>
+            <span class="li-tech">Python · Machine Learning · Search Ranking</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/adaptive-energy-management" target="_blank" rel="noopener">
+            <span class="li-name">adaptive-energy-management <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Multi-agent reinforcement learning (improved MAPPO) for battery storage and outage resilience; 144 tests.</span>
+            <span class="li-tech">Python · RL · MAPPO</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener">
+            <span class="li-name">Fake-News-Detection <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">TF-IDF + ML classification of news articles as real or fake.</span>
+            <span class="li-tech">Python · TF-IDF · NLTK</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener">
+            <span class="li-name">sentiment-api <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">TF-IDF + Logistic Regression sentiment analysis at 90% accuracy, served as a FastAPI service.</span>
+            <span class="li-tech">Python · FastAPI · NLP</span>
+          </a>
+        </div>
+      </details>
+      <details class="lib-group reveal">
+        <summary><span class="lib-ico"><svg class="fi-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12c0 3.9-3.8 7-8.5 7-1 0-2-.1-2.9-.4L4 20.5l1.3-3.6C4.1 15.5 3.5 13.8 3.5 12c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7z"/></svg></span> NLP Projects <span class="n">(5)</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="lib-items">
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa" target="_blank" rel="noopener">
+            <span class="li-name">bilingual-rag-pdf-qa <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Ask a PDF in Arabic or English; multilingual embeddings and FAISS retrieval with cited sources.</span>
+            <span class="li-tech">Python · RAG · FAISS · Mistral-7B</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener">
+            <span class="li-name">sentiment-api <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">Sentiment analysis API (TF-IDF + Logistic Regression, 90% accuracy) with a Streamlit front end.</span>
+            <span class="li-tech">Python · FastAPI · NLP</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener">
+            <span class="li-name">Fake-News-Detection <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">NLP pipeline classifying news as real or fake with TF-IDF, NLTK and Scikit-learn.</span>
+            <span class="li-tech">Python · NLTK · TF-IDF</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/CampaignForge" target="_blank" rel="noopener">
+            <span class="li-name">CampaignForge <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">LLM + RAG marketing campaign generation with structured outputs and platform-specific content.</span>
+            <span class="li-tech">Python · LangChain · RAG · LLMs</span>
+          </a>
+          <a class="lib-item" href="https://github.com/mohamedkhaled5543/ai-customer-support-automation" target="_blank" rel="noopener">
+            <span class="li-name">ai-customer-support-automation <span class="ext" aria-hidden="true">↗</span></span>
+            <span class="li-desc">LLM classification and routing of customer emails with structured outputs and error alerts.</span>
+            <span class="li-tech">n8n · LLM Agents · Structured Output</span>
+          </a>
+        </div>
+      </details>
+    </div>
   </div>
 </section>
-
-<!-- MORE PROJECTS -->
-<section id="more" aria-label="More selected projects">
-  <p class="eyebrow">02 · More Selected Work</p>
-  <h2>Engineering, <span class="chrome">beyond the chatbox.</span></h2>
-  <p class="lede">Retrieval, classification, APIs and backend systems — each project linked to its actual source. No invented client results. <a href="https://github.com/mohamedkhaled5543?tab=repositories" target="_blank" rel="noopener">More on GitHub ↗</a></p>
-  <div class="grid" id="more-grid">
-<article class="card reveal" data-category="generative">
-<div class="card-top"><span class="kicker">RAG + NLP</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa" target="_blank" rel="noopener" aria-label="Bilingual PDF Q&A repository on GitHub">↗</a></div>
-<h3>Bilingual PDF Q&A</h3><p>Arabic and English questions, document-grounded answers. A financial-filing RAG application using multilingual embeddings, FAISS and Mistral-7B.</p>
-<div class="tags"><span>Python</span><span>Streamlit</span><span>FAISS</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built the retrieval pipeline and question-language response flow. Arabic questions are translated for retrieval; smaller chunks, text cleaning and table-reading prompts address financial-document ambiguity. The current example is an Apple financial filing, not a universal document-processing service.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="ml">
-<div class="card-top"><span class="kicker">Applied Machine Learning</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/network-attack-detector" target="_blank" rel="noopener" aria-label="Network Attack Detector repository on GitHub">↗</a></div>
-<h3>Network Attack Detector</h3><p>Classifies network-flow records with Random Forest and XGBoost on UNSW-NB15. An adjustable threshold exposes the trade-off between missed attacks and false alarms.</p>
-<div class="tags"><span>Scikit-learn</span><span>XGBoost</span><span>Streamlit</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built preprocessing, model comparison and the Streamlit interface. The documented evaluation uses a held-out official test split, with preprocessing fitted on training data only. Predictions and ranked high-risk flows can be downloaded as results.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/network-attack-detector" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="generative">
-<div class="card-top"><span class="kicker">NLP + API Engineering</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener" aria-label="Sentiment Analysis API repository on GitHub">↗</a></div>
-<h3>Sentiment Analysis API</h3><p>A FastAPI service that cleans review text, applies a saved TF-IDF vectorizer and returns sentiment with model confidence. A separate Streamlit client calls the API.</p>
-<div class="tags"><span>FastAPI</span><span>TF-IDF</span><span>Scikit-learn</span><span>Streamlit</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Implemented text cleaning, the Pydantic request schema, saved model/vectorizer loading, and a prediction endpoint. The client validates empty input, calls the service and handles request failures. This card describes the committed implementation, not a guarantee that the old hosted API is currently online.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="ml">
-<div class="card-top"><span class="kicker">ML From First Principles</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/energy-consumption-predictor" target="_blank" rel="noopener" aria-label="Energy Consumption Predictor repository on GitHub">↗</a></div>
-<h3>Energy Consumption Predictor</h3><p>Compares scikit-learn linear regression with a from-scratch gradient-descent model for building energy consumption, with side-by-side predictions and convergence plots.</p>
-<div class="tags"><span>NumPy</span><span>Gradient descent</span><span>Scikit-learn</span><span>Streamlit</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Implemented feature preparation for building inputs, including occupancy and appliance ratios, scaling and categorical encoding. The app compares the two saved models and plots the recorded training loss and coefficients, making the underlying learning process visible.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/energy-consumption-predictor" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="ml">
-<div class="card-top"><span class="kicker">Applied Regression</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/car_price_model" target="_blank" rel="noopener" aria-label="Used Car Price Predictor repository on GitHub">↗</a></div>
-<h3>Used Car Price Predictor</h3><p>A regression project using CarDekho listings, feature engineering and model comparison. A Streamlit app rebuilds the training features to estimate a used car's price in Indian rupees.</p>
-<div class="tags"><span>Random Forest</span><span>Pandas</span><span>Feature engineering</span><span>Streamlit</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built data preparation, car-age and power-to-engine features, model comparison and an interactive prediction interface. The app loads a model bundle with its encoder, scaler and feature order. Its displayed tree-prediction spread is an ensemble diagnostic, not a guaranteed market-price interval.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/car_price_model" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="generative">
-<div class="card-top"><span class="kicker">Explainable NLP</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener" aria-label="News Text Classification repository on GitHub">↗</a></div>
-<h3>News Text Classification</h3><p>A Streamlit NLP application comparing Logistic Regression and Linear SVM on news text, with preprocessing, TF-IDF features and the words influencing each prediction.</p>
-<div class="tags"><span>NLTK</span><span>TF-IDF</span><span>Linear SVM</span><span>Scikit-learn</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>Built a text-cleaning and lemmatization pipeline, saved model loading, model selection and feature-contribution views. The model learns patterns in a historical news dataset. It is not a fact-checker; its SVM score is not a calibrated probability and performance can shift with other topics or sources.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener">View repository →</a>
-</article>
-<article class="card reveal" data-category="backend">
-<div class="card-top"><span class="kicker">Team Backend Project</span><a class="repo-link" href="https://github.com/mohamedkhaled5543/E-commerce" target="_blank" rel="noopener" aria-label="E-Commerce API repository on GitHub">↗</a></div>
-<h3>E-Commerce API</h3><p>A Docker-ready e-commerce backend API with FastAPI, PostgreSQL, Redis caching and JWT authentication, built as a four-member DSC 306 group project.</p>
-<div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>JWT</span></div><details class="note"><summary>Engineering &amp; my contribution</summary><p>A group project, not solo work: the repository README divides responsibilities across four members, covering authentication and security, products and categories with Redis caching, orders and cart, and a pytest suite with a monitoring dashboard. This card describes the shared system; my confirmed individual scope within the team will be added to this note.</p></details>
-<a class="card-cta" href="https://github.com/mohamedkhaled5543/E-commerce" target="_blank" rel="noopener">View repository →</a>
-</article>
-  </div>
-</section>
-
-<!-- LIBRARY -->
-<section id="library" aria-label="Machine learning and NLP project library">
-  <p class="eyebrow">03 · ML &amp; NLP Library</p>
-  <h2>Every model.<br><span class="chrome">One click away.</span></h2>
-  <p class="lede">The full Machine Learning and NLP collection. Open a section and pick any project — every card links straight to its repository.</p>
-  <details class="lib-group reveal" open>
-    <summary><span>🧠 Machine Learning Projects <span class="count">(10)</span></span><span class="toggle">Open / Close</span></summary>
-    <div class="lib-grid">
-<a class="lib-card" href="https://github.com/mohamedkhaled5543/network-attack-detector" target="_blank" rel="noopener">
-<span class="lib-repo">network-attack-detector ↗</span><strong>Network Attack Detector</strong><span class="lib-desc">ML intrusion detection on UNSW-NB15; XGBoost at 0.837 test F1 and 0.96 attack recall, with a live Streamlit app.</span><span class="lib-stack">Python · XGBoost · Streamlit</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/student-score-regression" target="_blank" rel="noopener">
-<span class="lib-repo">student-score-regression ↗</span><strong>Student Math Score Regression</strong><span class="lib-desc">Regression model comparison (Linear, Ridge, SVR, Random Forest) with preprocessing and tuning.</span><span class="lib-stack">Python · Scikit-learn · Regression</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/loan-default-predictor" target="_blank" rel="noopener">
-<span class="lib-repo">loan-default-predictor ↗</span><strong>Loan Default Predictor</strong><span class="lib-desc">Calibrated decision-tree risk prediction at 96.5% accuracy with a Plotly Streamlit dashboard.</span><span class="lib-stack">Python · Decision Trees · Plotly</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/energy-consumption-predictor" target="_blank" rel="noopener">
-<span class="lib-repo">energy-consumption-predictor ↗</span><strong>Energy Consumption Predictor</strong><span class="lib-desc">Sklearn Linear Regression benchmarked against a from-scratch gradient descent implementation.</span><span class="lib-stack">Python · Linear Regression · Gradient Descent</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/car_price_model" target="_blank" rel="noopener">
-<span class="lib-repo">car_price_model ↗</span><strong>Car Price Model</strong><span class="lib-desc">Used-car price prediction on 8K+ CarDekho listings; Random Forest R² 0.92 with a Streamlit app.</span><span class="lib-stack">Python · Random Forest · Streamlit</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/car-price-predictor" target="_blank" rel="noopener">
-<span class="lib-repo">car-price-predictor ↗</span><strong>Car Price Predictor</strong><span class="lib-desc">Streamlit prediction app serving a bundled model, scaler and encoder with joblib.</span><span class="lib-stack">Python · Joblib · Streamlit</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/intern-ml" target="_blank" rel="noopener">
-<span class="lib-repo">intern-ml ↗</span><strong>Intern ML — Search Ranking</strong><span class="lib-desc">Applied search ranking and discoverability notebooks on anonymized search data (FlyRank ML internship).</span><span class="lib-stack">Python · Machine Learning · Search Ranking</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/adaptive-energy-management" target="_blank" rel="noopener">
-<span class="lib-repo">adaptive-energy-management ↗</span><strong>Adaptive Energy Management</strong><span class="lib-desc">Multi-agent reinforcement learning (improved MAPPO) for battery storage and outage resilience; 144 tests.</span><span class="lib-stack">Python · RL · MAPPO</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener">
-<span class="lib-repo">Fake-News-Detection ↗</span><strong>Fake News Detection</strong><span class="lib-desc">TF-IDF + ML classification of news articles as real or fake.</span><span class="lib-stack">Python · TF-IDF · NLTK</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener">
-<span class="lib-repo">sentiment-api ↗</span><strong>Sentiment API</strong><span class="lib-desc">TF-IDF + Logistic Regression sentiment analysis at 90% accuracy, served as a FastAPI service.</span><span class="lib-stack">Python · FastAPI · NLP</span></a>
+<section class="section" id="dashboard">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">03 · Live Dashboard</p>
+      <h2 class="section-title">Real numbers, <em>fetched not written.</em></h2>
+      <p class="section-sub">Pulled from the GitHub API by a scheduled Action and cached as JSON in this repository. Nothing on this panel is typed by hand, and if the API is unreachable it says so instead of guessing.</p>
     </div>
-  </details>
-  <details class="lib-group reveal">
-    <summary><span>🗣️ NLP Projects <span class="count">(5)</span></span><span class="toggle">Open / Close</span></summary>
-    <div class="lib-grid">
-<a class="lib-card" href="https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa" target="_blank" rel="noopener">
-<span class="lib-repo">bilingual-rag-pdf-qa ↗</span><strong>Bilingual PDF RAG Q&A</strong><span class="lib-desc">Ask a PDF in Arabic or English; multilingual embeddings and FAISS retrieval with cited sources.</span><span class="lib-stack">Python · RAG · FAISS · Mistral-7B</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/sentiment-api" target="_blank" rel="noopener">
-<span class="lib-repo">sentiment-api ↗</span><strong>Sentiment API</strong><span class="lib-desc">Sentiment analysis API (TF-IDF + Logistic Regression, 90% accuracy) with a Streamlit front end.</span><span class="lib-stack">Python · FastAPI · NLP</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/Fake-News-Detection" target="_blank" rel="noopener">
-<span class="lib-repo">Fake-News-Detection ↗</span><strong>Fake News Detection</strong><span class="lib-desc">NLP pipeline classifying news as real or fake with TF-IDF, NLTK and Scikit-learn.</span><span class="lib-stack">Python · NLTK · TF-IDF</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/CampaignForge" target="_blank" rel="noopener">
-<span class="lib-repo">CampaignForge ↗</span><strong>CampaignForge AI</strong><span class="lib-desc">LLM + RAG marketing campaign generation with structured outputs and platform-specific content.</span><span class="lib-stack">Python · LangChain · RAG · LLMs</span></a><a class="lib-card" href="https://github.com/mohamedkhaled5543/ai-customer-support-automation" target="_blank" rel="noopener">
-<span class="lib-repo">ai-customer-support-automation ↗</span><strong>AI Customer Support Automation</strong><span class="lib-desc">LLM classification and routing of customer emails with structured outputs and error alerts.</span><span class="lib-stack">n8n · LLM Agents · Structured Output</span></a>
+    <div class="dash-grid" id="dash-kpis" aria-live="polite">
+      <div class="kpi"><span class="kpi-state"></span><p class="kpi-label">Public repositories</p><p class="kpi-value skeleton">&nbsp;</p><p class="kpi-note skeleton">&nbsp;</p></div>
+      <div class="kpi"><span class="kpi-state"></span><p class="kpi-label">Total stars</p><p class="kpi-value skeleton">&nbsp;</p><p class="kpi-note skeleton">&nbsp;</p></div>
+      <div class="kpi"><span class="kpi-state"></span><p class="kpi-label">Latest push</p><p class="kpi-value skeleton">&nbsp;</p><p class="kpi-note skeleton">&nbsp;</p></div>
+      <div class="kpi"><span class="kpi-state"></span><p class="kpi-label">Updated this month</p><p class="kpi-value skeleton">&nbsp;</p><p class="kpi-note skeleton">&nbsp;</p></div>
     </div>
-  </details>
-</section>
-
-<!-- ABOUT -->
-<section id="about" aria-label="About Mohamed Khaled">
-  <p class="eyebrow">04 · About Me</p>
-  <h2>Curious by nature.<br><span class="chrome">An engineer by practice.</span></h2>
-  <div class="about-grid">
-    <div>
-      <p>I'm <strong>Mohamed Khaled Hassan</strong> — Eissa is my nickname — a final-year Computer Science student at Helwan National University in Egypt, working toward a career in AI engineering.</p>
-      <p>I enjoy taking an idea beyond a notebook: designing the workflow, connecting models and tools, building the API, and making the result usable. My interests span Generative AI, RAG, NLP, agentic systems, deep learning and AI backend development.</p>
-      <p>My approach is simple: use AI where understanding and generation help. Use explicit rules where correctness needs to be predictable. Evaluate honestly, then improve.</p>
-      <p>Core stack: <strong>Python · LangChain · FastAPI · FAISS · n8n · PostgreSQL</strong></p>
-    </div>
-    <div class="mindset" aria-label="Working mindset"># build with intention
-understand(problem)
-connect(knowledge, tools)
-evaluate(honestly)
-<span class="gold">iterate()</span> ▍
-# LEARN BY BUILDING ↗</div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="expertise" aria-label="Technical skills">
-  <p class="eyebrow">05 · Technical Toolkit</p>
-  <h2>The right tools.<br><span class="chrome">For the actual problem.</span></h2>
-  <p class="lede">Grouped by how I actually use them today — core tools first, then working knowledge, then what I'm actively learning. No arbitrary proficiency percentages.</p>
-  <div class="tiers">
-    <div class="tier reveal"><h3>Core</h3><p>Python · SQL · NumPy · Pandas · Scikit-learn · LangChain · FAISS / vector search · embeddings · RAG · prompt design · structured outputs · n8n · FastAPI · Streamlit · REST APIs · Git &amp; GitHub</p></div>
-    <div class="tier reveal"><h3>Working Knowledge</h3><p>JavaScript · PostgreSQL · Transformers &amp; NLP · deep learning (CNNs, transfer learning) · ML evaluation &amp; feature engineering · EDA &amp; visualization</p></div>
-    <div class="tier learning reveal"><h3>Currently Learning</h3><p>LangGraph &amp; agentic patterns · Docker · Next.js &amp; TypeScript · Azure AI / Microsoft Foundry</p></div>
-  </div>
-  <div class="skill-grid">
-    <details class="skill"><summary>{ } Programming languages<span>Python · SQL · JavaScript</span></summary><p>Python for AI pipelines and backend applications, SQL for data work, and JavaScript for workflow validation and integrations.</p></details>
-    <details class="skill"><summary>◈ Generative AI &amp; LLMs<span>LangChain · RAG · FAISS · Embeddings</span></summary><p>LLM integration, prompt design, structured outputs and retrieval pipelines. Fine-tuning concepts from technical learning; no claim of a fine-tuned production model.</p></details>
-    <details class="skill"><summary>⌁ AI &amp; machine learning<span>Scikit-learn · CNNs · Transfer learning</span></summary><p>Regression, classification, model evaluation, preprocessing and feature engineering. Deep learning project work with TensorFlow/Keras and PyTorch fundamentals.</p></details>
-    <details class="skill"><summary>⇄ AI automation<span>n8n · Agents · APIs · Webhooks</span></summary><p>Multi-step business workflows, tool-using agents, request routing, business-rule validation, notifications and error handling.</p></details>
-    <details class="skill"><summary>⌘ Backend development<span>FastAPI · Streamlit · PostgreSQL</span></summary><p>REST APIs, structured validation with Pydantic, data connections and practical interfaces for AI and machine learning applications.</p></details>
-    <details class="skill"><summary>▥ Data science<span>Pandas · NumPy · EDA · Visualization</span></summary><p>Cleaning and exploring data, statistical analysis, feature preparation, and plots using Matplotlib and Seaborn.</p></details>
-    <details class="skill"><summary>⎇ Tools &amp; technologies<span>Git · GitHub · Colab · Kaggle</span></summary><p>Version control and notebooks in Colab and Kaggle. Docker is on my current learning list, not a core tool yet.</p></details>
-    <details class="skill"><summary>Aa Natural language processing<span>TF-IDF · Transformers · Text classification</span></summary><p>Text preprocessing, tokenization, embeddings, sentiment analysis and Arabic/English retrieval applications.</p></details>
-  </div>
-</section>
-
-<!-- JOURNEY -->
-<section id="journey" aria-label="Experience and education">
-  <p class="eyebrow">06 · Experience &amp; Education</p>
-  <h2>Learning with intent.<br><span class="chrome">Building along the way.</span></h2>
-  <p class="lede">The work, the training and the degree behind it — every entry once.</p>
-  <div class="timeline" style="margin-top:2.6rem">
-    <div class="t-item reveal">
-      <p class="when">Data Analysis &amp; AI · Nov 2025 – Present</p>
-      <h3>Instant Software Solution — Data Analysis &amp; AI Trainee · Cairo</h3>
-      <p>Applied Python and Object-Oriented Programming to build practical solutions and strengthen software development fundamentals. Used NumPy and Pandas for data manipulation, cleaning, transformation and exploratory data analysis, and Excel, Power BI and Tableau to analyze datasets, create visualizations and communicate data-driven insights.</p>
-      <p>Worked with Microsoft SQL Server and database concepts including SQL querying, data management and relational database operations, and applied web scraping to collect and prepare data from online sources. Hands-on machine learning across data preprocessing, feature engineering, model development and evaluation, plus deep learning and computer vision concepts applied to practical AI problems.</p>
-      <p>An 11-month intensive programme covering Python, data analysis, machine learning, deep learning, computer vision, NLP, transformers and RAG, with more than ten hands-on projects.</p>
-    </div>
-    <div class="t-item reveal">
-      <p class="when">AI Track · Completed Internship</p>
-      <h3>Tips Hindawi Edrak for AI</h3>
-      <p>Applied Generative AI, LLMs and retrieval-augmented generation while working on CampaignForge AI. Practical experience connecting AI models, knowledge sources and application backends.</p>
-      <span class="badge">✦ Second-place performance — selected from 1,000+ applicants; finished 2nd top performer</span>
-    </div>
-    <div class="t-item reveal">
-      <p class="when">Fully Funded · Nominated Place</p>
-      <h3>Train to Hire × Sprints</h3>
-      <p>Agentic AI Development programme — fully funded, nominated place; enrolled December 2026.</p>
-    </div>
-    <div class="t-item reveal">
-      <p class="when">90-Hour Technical Training · Completed</p>
-      <h3>Information Technology Institute — ITI</h3>
-      <p>Machine Learning and Data Science training covering machine learning, deep learning, data science and the mathematics behind them.</p>
-    </div>
-    <div class="t-item reveal">
-      <p class="when">Mentorship · Selected</p>
-      <h3>Deloitte Innovation Hub</h3>
-      <p>NextStep Mentorship Program — selected participant.</p>
-    </div>
-    <div class="t-item reveal">
-      <p class="when">Education · Expected 2027</p>
-      <h3>Bachelor's in Computer Science — Helwan National University, Egypt</h3>
-      <p>Final-year student. Focused on AI engineering, from machine learning foundations to LLM applications and intelligent automation.</p>
+    <div class="dash-body">
+      <div class="dash-card reveal">
+        <h3>Recently updated <small id="dash-source">loading</small></h3>
+        <div class="repo-list" id="dash-repos">
+          <div class="repo-row"><span class="skeleton" style="width:60%">&nbsp;</span></div>
+          <div class="repo-row"><span class="skeleton" style="width:45%">&nbsp;</span></div>
+          <div class="repo-row"><span class="skeleton" style="width:52%">&nbsp;</span></div>
+        </div>
+        <p class="dash-note" id="dash-note">Reading data/github.json …</p>
+      </div>
+      <div class="dash-card reveal d1">
+        <h3>Currently learning <small>in progress</small></h3>
+        <div class="learning-list">
+          <span class="chip learn">LangGraph &amp; agentic patterns</span>
+          <span class="chip learn">Docker</span>
+          <span class="chip learn">Next.js &amp; TypeScript</span>
+          <span class="chip learn">Azure AI / Microsoft Foundry</span>
+        </div>
+        <h3 style="margin-top:1.5rem">Featured in this portfolio</h3>
+        <div class="learning-list">
+          <a class="chip" href="#work" data-project="campaignforge">CampaignForge AI</a>
+          <a class="chip" href="#work" data-project="hotel-ops">Smart Hotel Operations</a>
+          <a class="chip" href="#work" data-project="customer-support">AI Customer Support</a>
+          <a class="chip" href="#work" data-project="cancellation-agent">Order Cancellation Agent</a>
+          <a class="chip" href="#work" data-project="adaptive-energy">Adaptive Energy Management</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- CONTACT -->
-<section id="contact" aria-label="Contact">
-  <div class="contact-box reveal">
-    <p class="eyebrow">07 · Let's Connect</p>
-    <h2>Good ideas deserve<br><span class="chrome">good engineering.</span></h2>
-    <p>Have an AI project in mind, an internship opportunity, or something worth building together? I'd like to hear about it.</p>
-    <p><a class="email-big" href="mailto:mohamedeissa651@gmail.com">mohamedeissa651@gmail.com ↗</a></p>
-    <div class="cta-row" style="justify-content:center;margin:1.8rem 0 0">
-      <a class="btn cv" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" target="_blank" rel="noopener">View CV ↗</a>
-      <a class="btn cv-line" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV ↓</a>
-      <a class="btn solid" href="mailto:mohamedeissa651@gmail.com">Write me an email ↗</a>
-      <button class="btn" id="copy-email" type="button">Copy email ⧉</button>
-      <a class="btn" href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">Explore the code · GitHub ↗</a>
-      <a class="btn" href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">Professional connections · LinkedIn ↗</a>
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">04 · Skills</p>
+      <h2 class="section-title">The right tools <em>for the actual problem.</em></h2>
+      <p class="section-sub">Grouped by how I actually use them today, not by a percentage bar. Pick a skill to see the projects behind it.</p>
     </div>
-    <p style="margin-top:1.6rem;font-size:.88rem;color:var(--faint)">Email opens your mail app. No tracking, no form collecting your details.</p>
+    <div class="skills-layout">
+      <div class="reveal">
+        <div class="cat-tabs" id="skill-tabs" role="group" aria-label="Skill categories">
+          <button class="cat-tab" data-cat="all" aria-pressed="true">All</button>
+          <button class="cat-tab" data-cat="aiml" aria-pressed="false">AI &amp; Machine Learning</button>
+          <button class="cat-tab" data-cat="llm" aria-pressed="false">LLM Engineering</button>
+          <button class="cat-tab" data-cat="agents" aria-pressed="false">Agentic AI &amp; Automation</button>
+          <button class="cat-tab" data-cat="backend" aria-pressed="false">Backend Engineering</button>
+          <button class="cat-tab" data-cat="frontend" aria-pressed="false">Interfaces</button>
+          <button class="cat-tab" data-cat="data" aria-pressed="false">Data &amp; Tooling</button>
+          <button class="cat-tab" data-cat="platform" aria-pressed="false">Platforms</button>
+        </div>
+        <div class="skill-cloud" id="skill-cloud">
+          <button class="skill-node" data-level="core" data-skill="Python" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Python</button>
+          <button class="skill-node" data-level="core" data-skill="Pandas" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Pandas</button>
+          <button class="skill-node" data-level="core" data-skill="NumPy" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>NumPy</button>
+          <button class="skill-node" data-level="core" data-skill="Scikit-learn" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Scikit-learn</button>
+          <button class="skill-node" data-level="working" data-skill="Deep learning" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Deep learning</button>
+          <button class="skill-node" data-level="working" data-skill="Model evaluation" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Model evaluation</button>
+          <button class="skill-node" data-level="working" data-skill="Feature engineering" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Feature engineering</button>
+          <button class="skill-node" data-level="working" data-skill="EDA &amp; visualization" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>EDA &amp; visualization</button>
+          <button class="skill-node" data-level="working" data-skill="Reinforcement learning" data-cat="aiml" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Reinforcement learning</button>
+          <button class="skill-node" data-level="core" data-skill="LLMs" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>LLMs</button>
+          <button class="skill-node" data-level="core" data-skill="RAG" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>RAG</button>
+          <button class="skill-node" data-level="core" data-skill="Embeddings" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Embeddings</button>
+          <button class="skill-node" data-level="core" data-skill="FAISS" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>FAISS</button>
+          <button class="skill-node" data-level="core" data-skill="Prompt design" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Prompt design</button>
+          <button class="skill-node" data-level="core" data-skill="Structured outputs" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Structured outputs</button>
+          <button class="skill-node" data-level="core" data-skill="LangChain" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>LangChain</button>
+          <button class="skill-node" data-level="working" data-skill="Hugging Face / Transformers" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Hugging Face / Transformers</button>
+          <button class="skill-node" data-level="learning" data-skill="Fine-tuning concepts" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Fine-tuning concepts</button>
+          <button class="skill-node" data-level="working" data-skill="NLP" data-cat="llm" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>NLP</button>
+          <button class="skill-node" data-level="core" data-skill="AI agents" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>AI agents</button>
+          <button class="skill-node" data-level="core" data-skill="n8n" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>n8n</button>
+          <button class="skill-node" data-level="working" data-skill="Tool calling" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Tool calling</button>
+          <button class="skill-node" data-level="working" data-skill="Agentic workflows" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Agentic workflows</button>
+          <button class="skill-node" data-level="learning" data-skill="LangGraph" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>LangGraph</button>
+          <button class="skill-node" data-level="working" data-skill="Error handling" data-cat="agents" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Error handling</button>
+          <button class="skill-node" data-level="core" data-skill="FastAPI" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>FastAPI</button>
+          <button class="skill-node" data-level="core" data-skill="REST APIs" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>REST APIs</button>
+          <button class="skill-node" data-level="core" data-skill="Pydantic" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Pydantic</button>
+          <button class="skill-node" data-level="working" data-skill="PostgreSQL" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>PostgreSQL</button>
+          <button class="skill-node" data-level="core" data-skill="SQL" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>SQL</button>
+          <button class="skill-node" data-level="working" data-skill="Redis" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Redis</button>
+          <button class="skill-node" data-level="working" data-skill="Authentication" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Authentication</button>
+          <button class="skill-node" data-level="working" data-skill="Testing" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Testing</button>
+          <button class="skill-node" data-level="learning" data-skill="Docker" data-cat="backend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Docker</button>
+          <button class="skill-node" data-level="core" data-skill="Streamlit" data-cat="frontend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Streamlit</button>
+          <button class="skill-node" data-level="working" data-skill="JavaScript" data-cat="frontend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>JavaScript</button>
+          <button class="skill-node" data-level="working" data-skill="HTML &amp; CSS" data-cat="frontend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>HTML &amp; CSS</button>
+          <button class="skill-node" data-level="learning" data-skill="Next.js &amp; TypeScript" data-cat="frontend" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Next.js &amp; TypeScript</button>
+          <button class="skill-node" data-level="core" data-skill="Git &amp; GitHub" data-cat="data" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Git &amp; GitHub</button>
+          <button class="skill-node" data-level="working" data-skill="Colab &amp; Kaggle" data-cat="data" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Colab &amp; Kaggle</button>
+          <button class="skill-node" data-level="working" data-skill="Power BI &amp; Tableau" data-cat="data" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Power BI &amp; Tableau</button>
+          <button class="skill-node" data-level="working" data-skill="Excel &amp; SQL Server" data-cat="data" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Excel &amp; SQL Server</button>
+          <button class="skill-node" data-level="working" data-skill="Gemini API" data-cat="platform" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Gemini API</button>
+          <button class="skill-node" data-level="working" data-skill="OpenRouter" data-cat="platform" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>OpenRouter</button>
+          <button class="skill-node" data-level="learning" data-skill="Azure AI / Foundry" data-cat="platform" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>Azure AI / Foundry</button>
+          <button class="skill-node" data-level="working" data-skill="GitHub Pages" data-cat="platform" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>GitHub Pages</button>
+          <button class="skill-node" data-level="learning" data-skill="CI/CD" data-cat="platform" aria-pressed="false"><span class="lvl" aria-hidden="true"></span>CI/CD</button>
+        </div>
+        <div class="skill-legend">
+          <span><i style="background:var(--cyan)"></i> core, used daily</span>
+          <span><i style="background:var(--blue-soft)"></i> working knowledge</span>
+          <span><i style="background:#fbbf24"></i> currently learning</span>
+        </div>
+      </div>
+      <aside class="skill-panel reveal d1" id="skill-panel" aria-live="polite">
+        <p class="sp-cat" id="sp-cat">AI &amp; Machine Learning</p>
+        <h3 id="sp-name">Python</h3>
+        <p class="sp-sum" id="sp-sum">The language every project here is written in.</p>
+        <div class="sp-block">
+          <h4>Related skills</h4>
+          <div class="sp-links" id="sp-related"></div>
+        </div>
+        <div class="sp-block">
+          <h4>Projects</h4>
+          <div class="sp-links" id="sp-projects"></div>
+        </div>
+      </aside>
+    </div>
   </div>
 </section>
-
-<footer>
-  <span>mk. © 2026 Mohamed Khaled Eissa · Built with intention. Hosted on GitHub Pages.</span>
-  <nav aria-label="Footer">
-    <a href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
-    <a href="mailto:mohamedeissa651@gmail.com">Email ↗</a>
-    <a href="https://mohamedkhaled5543.github.io/">Portfolio ↗</a>
-    <a href="#home">Back to top ↑</a>
-  </nav>
-</footer>
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">03 · Experience &amp; Education</p>
+      <h2 class="section-title">Learning with intent. <em>Building along the way.</em></h2>
+      <p class="section-sub">The work, the training and the degree behind it — every entry once.</p>
+    </div>
+    <div class="timeline">
+      <article class="exp-item reveal">
+        <p class="exp-kicker">Data Analysis &amp; AI · Nov 2025 – Present</p>
+        <h3>Instant Software Solution — Data Analysis &amp; AI Trainee · Cairo</h3>
+        <div class="exp-body"><p>Applied Python and Object-Oriented Programming to build practical solutions and strengthen software development fundamentals. Used NumPy and Pandas for data manipulation, cleaning, transformation and exploratory data analysis, and Excel, Power BI and Tableau to analyze datasets, create visualizations and communicate data-driven insights.</p><p>Worked with Microsoft SQL Server and database concepts including SQL querying, data management and relational database operations, and applied web scraping to collect and prepare data from online sources. Hands-on machine learning across data preprocessing, feature engineering, model development and evaluation, plus deep learning and computer vision concepts applied to practical AI problems.</p><p>An 11-month intensive programme covering Python, data analysis, machine learning, deep learning, computer vision, NLP, transformers and RAG, with more than ten hands-on projects.</p></div>
+        
+      </article>
+      <article class="exp-item reveal">
+        <p class="exp-kicker">AI Track · Completed Internship</p>
+        <h3>Tips Hindawi Edrak for AI</h3>
+        <div class="exp-body"><p>Applied Generative AI, LLMs and retrieval-augmented generation while working on CampaignForge AI. Practical experience connecting AI models, knowledge sources and application backends.</p></div>
+        <p class="exp-badge">✦ Second-place performance — selected from 1,000+ applicants; finished 2nd top performer</p>
+      </article>
+      <article class="exp-item reveal">
+        <p class="exp-kicker">Fully Funded · Nominated Place</p>
+        <h3>Train to Hire × Sprints</h3>
+        <div class="exp-body"><p>Agentic AI Development programme — fully funded, nominated place; enrolled December 2026.</p></div>
+        
+      </article>
+      <article class="exp-item reveal">
+        <p class="exp-kicker">90-Hour Technical Training · Completed</p>
+        <h3>Information Technology Institute — ITI</h3>
+        <div class="exp-body"><p>Machine Learning and Data Science training covering machine learning, deep learning, data science and the mathematics behind them.</p></div>
+        
+      </article>
+      <article class="exp-item reveal">
+        <p class="exp-kicker">Mentorship · Selected</p>
+        <h3>Deloitte Innovation Hub</h3>
+        <div class="exp-body"><p>NextStep Mentorship Program — selected participant.</p></div>
+        
+      </article>
+      <article class="exp-item reveal">
+        <p class="exp-kicker">Education · Expected 2027</p>
+        <h3>Bachelor's in Computer Science — Helwan National University, Egypt</h3>
+        <div class="exp-body"><p>Final-year student. Focused on AI engineering, from machine learning foundations to LLM applications and intelligent automation.</p></div>
+        
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section" id="terminal">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">06 · Terminal</p>
+      <h2 class="section-title">Ask the site <em>directly.</em></h2>
+      <p class="section-sub">A real command line over the same content data. Type <b>help</b> to see what it knows.</p>
+    </div>
+    <div class="terminal-shell reveal">
+      <div class="term-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="title">mohamed@portfolio — zsh</span>
+      </div>
+      <div class="term-body" id="term-body" tabindex="0" role="log" aria-live="polite" aria-label="Terminal output"></div>
+      <div class="term-input-row">
+        <label for="term-input" aria-hidden="true">$</label>
+        <input class="term-input" id="term-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+               aria-label="Terminal command" placeholder="type help and press Enter">
+      </div>
+    </div>
+    <div class="term-suggest">
+      <button type="button" data-cmd="help">help</button>
+      <button type="button" data-cmd="about">about</button>
+      <button type="button" data-cmd="projects">projects</button>
+      <button type="button" data-cmd="skills">skills</button>
+      <button type="button" data-cmd="experience">experience</button>
+      <button type="button" data-cmd="github">github</button>
+      <button type="button" data-cmd="contact">contact</button>
+      <button type="button" data-cmd="clear">clear</button>
+    </div>
+  </div>
+</section>
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <p class="eyebrow">06 · Let's Connect</p>
+      <h2>Good ideas deserve good engineering.</h2>
+      <p>Have an AI project in mind, an internship opportunity, or something worth building together? I'd like to hear about it.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:mohamedeissa651@gmail.com">Write me an email ↗</a>
+        <button class="btn btn-glass" id="copy-email" data-email="mohamedeissa651@gmail.com">Copy email ⧉</button>
+        <a class="btn btn-glass" href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>Download CV ↓</a>
+      </div>
+      <div class="contact-links">
+        <a href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:mohamedeissa651@gmail.com">mohamedeissa651@gmail.com</a>
+      </div>
+      <p class="copy-note" id="copy-note">Email opens your mail app. No tracking, no form collecting your details.</p>
+    </div>
+  </div>
+</section>
 </main>
-
-<script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* ---- neural network hero canvas ---- */
-  var canvas = document.getElementById("neural");
-  if (canvas && canvas.getContext) {
-    var ctx = canvas.getContext("2d"), nodes = [], W = 0, H = 0, raf = null;
-    function resize(){
-      var r = canvas.parentElement.getBoundingClientRect();
-      W = canvas.width = Math.max(320, Math.floor(r.width));
-      H = canvas.height = Math.max(320, Math.floor(r.height));
-      var count = Math.min(90, Math.floor(W * H / 16000));
-      nodes = [];
-      for (var i = 0; i < count; i++) {
-        nodes.push({x: Math.random()*W, y: Math.random()*H,
-          vx: (Math.random()-.5)*.35, vy: (Math.random()-.5)*.35,
-          r: 1.4 + Math.random()*2.2});
-      }
-    }
-    function draw(){
-      ctx.clearRect(0,0,W,H);
-      var i,j,a,b,dx,dy,d;
-      for (i=0;i<nodes.length;i++){ a=nodes[i];
-        for (j=i+1;j<nodes.length;j++){ b=nodes[j];
-          dx=a.x-b.x; dy=a.y-b.y; d=dx*dx+dy*dy;
-          if (d < 16900) {
-            ctx.strokeStyle = "rgba(45,212,191," + (0.22*(1-d/16900)).toFixed(3) + ")";
-            ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
-          }
-        }
-      }
-      for (i=0;i<nodes.length;i++){ a=nodes[i];
-        ctx.fillStyle = "rgba(190,250,240,.9)";
-        ctx.shadowColor = "rgba(45,212,191,.9)"; ctx.shadowBlur = 8;
-        ctx.beginPath(); ctx.arc(a.x,a.y,a.r,0,Math.PI*2); ctx.fill();
-        ctx.shadowBlur = 0;
-        if (!reduced) {
-          a.x += a.vx; a.y += a.vy;
-          if (a.x < 0 || a.x > W) a.vx *= -1;
-          if (a.y < 0 || a.y > H) a.vy *= -1;
-        }
-      }
-      if (!reduced) raf = requestAnimationFrame(draw);
-    }
-    resize(); draw();
-    var t; window.addEventListener("resize", function(){ clearTimeout(t); t=setTimeout(function(){ if(raf)cancelAnimationFrame(raf); resize(); draw(); },180); });
-  }
-
-  /* ---- domain filter chips (flagship + more + spotlight) ---- */
-  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll("[data-category]"));
-  chips.forEach(function(chip){
-    chip.addEventListener("click", function(){
-      var f = chip.getAttribute("data-filter");
-      chips.forEach(function(c){ c.setAttribute("aria-pressed", c===chip ? "true" : "false"); });
-      cards.forEach(function(card){
-        var show = f === "all" || card.getAttribute("data-category") === f;
-        card.classList.toggle("hidden-card", !show);
-        if (show) card.classList.add("in");
-      });
-    });
-  });
-
-  /* ---- reveal on scroll ---- */
-  var revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduced) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, {threshold: .12});
-    revealEls.forEach(function(el){ io.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add("in"); });
-  }
-
-  /* ---- metric counters ---- */
-  var counters = document.querySelectorAll("[data-count]");
-  function animateCount(el){
-    var target = parseFloat(el.getAttribute("data-count"));
-    var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
-    if (reduced) { el.textContent = target.toFixed(decimals); return; }
-    var start = null, dur = 1300;
-    function step(ts){
-      if (!start) start = ts;
-      var p = Math.min(1, (ts-start)/dur), eased = 1-Math.pow(1-p,3);
-      el.textContent = (target*eased).toFixed(decimals);
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  if ("IntersectionObserver" in window) {
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); } });
-    }, {threshold: .5});
-    counters.forEach(function(el){ cio.observe(el); });
-  } else { counters.forEach(animateCount); }
-
-  /* ---- nav active state ---- */
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".rail nav a"));
-  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
-  if ("IntersectionObserver" in window) {
-    var nio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) {
-          navLinks.forEach(function(a){
-            a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id);
-          });
-        }
-      });
-    }, {rootMargin: "-40% 0px -55% 0px"});
-    sections.forEach(function(s){ nio.observe(s); });
-  }
-
-  /* ---- copy email ---- */
-  var copyBtn = document.getElementById("copy-email");
-  if (copyBtn) copyBtn.addEventListener("click", function(){
-    var email = "mohamedeissa651@gmail.com";
-    function done(){ copyBtn.textContent = "Copied ✓"; setTimeout(function(){ copyBtn.textContent = "Copy email ⧉"; }, 2000); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(email).then(done).catch(function(){ window.location.href = "mailto:" + email; });
-    } else { window.location.href = "mailto:" + email; }
-  });
-})();
-</script>
+<footer>
+  <div class="wrap foot-grid">
+    <p>mk. © 2026 Mohamed Khaled Eissa · Built with intention. Hosted on GitHub Pages.</p>
+    <div class="foot-links">
+      <a href="https://github.com/mohamedkhaled5543" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/mkhaled-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:mohamedeissa651@gmail.com">Email ↗</a>
+      <a href="Mohamed_Khaled_Eissa_CV_Master_1page.pdf" download>CV ↓</a>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+<dialog class="pdialog" id="project-dialog" aria-labelledby="pd-title">
+  <div class="pdialog-scroll">
+    <div class="pdialog-head">
+      <div>
+        <h2 id="pd-title">Project</h2>
+        <p class="tagline" id="pd-tagline"></p>
+      </div>
+      <button class="pdialog-close" id="pd-close" aria-label="Close project">✕</button>
+    </div>
+    <div class="pdialog-body" id="pd-body"></div>
+  </div>
+</dialog>
+<script id="pf-data" type="application/json">{"meta":{"title":"Mohamed Khaled Eissa | AI Engineer","description":"Mohamed Khaled Eissa — AI Engineer building Generative AI, LLM, RAG, agentic automation, machine learning and NLP systems. Final-year Computer Science student at Helwan National University, Cairo, Egypt.","keywords":"AI Engineer, Generative AI, LLMs, RAG, AI Agents, Machine Learning, NLP, LangChain, FastAPI, n8n, Mohamed Khaled","canonical":"https://mohamedkhaled5543.github.io/","themeColor":"#05070f","ogTitle":"Mohamed Khaled Eissa | AI Engineer","ogDescription":"Generative AI · LLMs · RAG · AI Agents · Machine Learning · NLP — systems that work, evaluated honestly."},"profile":{"name":"Mohamed Khaled Eissa","shortName":"Mohamed Khaled","initials":"mk.","role":"AI Engineer","location":"Cairo, Egypt","university":"Helwan National University","graduation":"2027","status":"Open to AI engineering opportunities","email":"mohamedeissa651@gmail.com","github":"https://github.com/mohamedkhaled5543","githubUser":"mohamedkhaled5543","linkedin":"https://www.linkedin.com/in/mkhaled-ai","cv":"Mohamed_Khaled_Eissa_CV_Master_1page.pdf","tagline":"Generative AI · LLMs · RAG · AI Agents · Machine Learning · NLP","headline":"I build AI systems that answer, act and hold up under evaluation.","pitch":"From language models to systems that work. I'm Mohamed Khaled — I build AI applications that connect knowledge, models and tools to solve practical problems. Built with purpose. Evaluated honestly.","roles":["AI Engineer","LLM Engineer","RAG Developer","AI Automation Engineer","Agentic AI Developer"],"terminalLines":["pipelines that answer from your own documents","agents that check before they act","retrieval that cites the page it used","automation where the rules have to be predictable","models evaluated honestly, baselines kept"]},"stats":[{"value":"13","label":"projects showcased, each linked to its source"},{"value":"10+","label":"hands-on AI projects built across ML, DL, CV, NLP & RAG"},{"value":"2×","label":"selected · Deloitte NextStep Mentorship & Sprints Agentic AI"},{"value":"2nd","label":"top performer · Tips Hindawi Edrak for AI, from 1,000+ applicants"}],"nav":[{"href":"#work","label":"Work"},{"href":"#dashboard","label":"Dashboard"},{"href":"#skills","label":"Skills"},{"href":"#experience","label":"Experience"},{"href":"#terminal","label":"Terminal"},{"href":"#contact","label":"Contact"}],"about":{"eyebrow":"01 · About","title":"Curious by nature. An engineer by practice.","paragraphs":["I'm Mohamed Khaled Hassan — Eissa is my nickname — a final-year Computer Science student at Helwan National University in Egypt, working toward a career in AI engineering.","I enjoy taking an idea beyond a notebook: designing the workflow, connecting models and tools, building the API, and making the result usable. My interests span Generative AI, RAG, NLP, agentic systems, deep learning and AI backend development.","My approach is simple: use AI where understanding and generation help. Use explicit rules where correctness needs to be predictable. Evaluate honestly, then improve."],"stack":"Core stack: Python · LangChain · FastAPI · FAISS · n8n · PostgreSQL","principles":["understand(problem)","connect(knowledge, tools)","evaluate(honestly)","iterate()"],"note":"# build with intention"},"skillCategories":[{"id":"aiml","name":"AI & Machine Learning","glyph":"◈","blurb":"Models, evaluation and the maths behind them."},{"id":"llm","name":"LLM Engineering","glyph":"⌁","blurb":"Retrieval, prompting and grounded generation."},{"id":"agents","name":"Agentic AI & Automation","glyph":"⇄","blurb":"Agents, tools and multi-step workflows."},{"id":"backend","name":"Backend Engineering","glyph":"⌘","blurb":"APIs, data and the layer that serves the model."},{"id":"frontend","name":"Interfaces","glyph":"▤","blurb":"Making the result usable by someone else."},{"id":"data","name":"Data & Tooling","glyph":"▥","blurb":"Analysis, version control and the daily kit."},{"id":"platform","name":"Platforms","glyph":"◎","blurb":"Model providers and cloud services I build on."}],"skills":[{"name":"Python","cat":"aiml","level":"core","summary":"The language every project here is written in: data pipelines, model training, APIs and automation glue.","related":["Pandas","NumPy","Scikit-learn","FastAPI"],"projects":["campaignforge","adaptive-energy","ecommerce-api"]},{"name":"Pandas","cat":"aiml","level":"core","summary":"Data manipulation, cleaning, transformation and exploratory analysis before any model is trained.","related":["NumPy","EDA & visualization","Feature engineering"],"projects":["car-price","energy-predictor","student-score-regression"]},{"name":"NumPy","cat":"aiml","level":"core","summary":"Array work and the from-scratch gradient descent implementation in the energy project.","related":["Python","Pandas","Linear regression"],"projects":["energy-predictor"]},{"name":"Scikit-learn","cat":"aiml","level":"core","summary":"Regression, classification, preprocessing pipelines and model comparison across the ML projects.","related":["Model evaluation","Feature engineering","XGBoost"],"projects":["network-detector","car-price","loan-default-predictor","student-score-regression"]},{"name":"Deep learning","cat":"aiml","level":"working","summary":"CNNs, transfer learning and training loops with TensorFlow/Keras and PyTorch fundamentals.","related":["Transformers","Scikit-learn"],"projects":["energy-predictor","network-detector"]},{"name":"Model evaluation","cat":"aiml","level":"working","summary":"Held-out splits, preprocessing fitted on training data only, and keeping the baseline in the repo so the comparison is honest.","related":["Scikit-learn","Feature engineering"],"projects":["adaptive-energy","network-detector"]},{"name":"Feature engineering","cat":"aiml","level":"working","summary":"Car age, power-to-engine ratios, occupancy ratios and categorical encoding built from the raw data.","related":["Pandas","Scikit-learn"],"projects":["car-price","energy-predictor"]},{"name":"EDA & visualization","cat":"aiml","level":"working","summary":"Exploration and plots with Matplotlib and Seaborn, and dashboards in Power BI and Tableau.","related":["Pandas","NumPy"],"projects":["car-price","student-score-regression"]},{"name":"Reinforcement learning","cat":"aiml","level":"working","summary":"Multi-agent MAPPO training for battery and grid energy scheduling, measured across seeds.","related":["Python","Model evaluation"],"projects":["adaptive-energy"]},{"name":"LLMs","cat":"llm","level":"core","summary":"Integration, prompting and structured output across Gemini, Mistral-Nemo and OpenRouter models.","related":["Prompt design","Structured outputs","RAG"],"projects":["campaignforge","edupilot","bilingual-rag"]},{"name":"RAG","cat":"llm","level":"core","summary":"Retrieval-augmented generation over PDFs and course materials, with citations back to the source page.","related":["Embeddings","FAISS","Chunking","LLMs"],"projects":["campaignforge","bilingual-rag","edupilot"]},{"name":"Embeddings","cat":"llm","level":"core","summary":"Multilingual embeddings for Arabic and English retrieval, MiniLM for the marketing knowledge base.","related":["FAISS","RAG"],"projects":["bilingual-rag","campaignforge"]},{"name":"FAISS","cat":"llm","level":"core","summary":"Vector search index behind the retrieval step in both RAG applications.","related":["Embeddings","RAG"],"projects":["campaignforge","bilingual-rag"]},{"name":"Prompt design","cat":"llm","level":"core","summary":"Prompts that force usable output: language control, table-reading instructions and explicit source grounding.","related":["Structured outputs","LLMs"],"projects":["campaignforge","bilingual-rag"]},{"name":"Structured outputs","cat":"llm","level":"core","summary":"Pydantic validation and output parsers so a model response becomes data the application can trust.","related":["Pydantic","Prompt design"],"projects":["campaignforge","customer-support"]},{"name":"LangChain","cat":"llm","level":"core","summary":"Chains, retrievers and provider abstraction across the RAG and campaign projects.","related":["RAG","LLMs","FAISS"],"projects":["campaignforge","bilingual-rag"]},{"name":"Hugging Face / Transformers","cat":"llm","level":"working","summary":"Transformer models and tokenizers used in NLP work and as the embedding layer.","related":["NLP","Embeddings"],"projects":["bilingual-rag","news-classifier"]},{"name":"Fine-tuning concepts","cat":"llm","level":"learning","summary":"Studied in the internship and in technical learning. No fine-tuned production model is claimed.","related":["LLMs","Transformers"],"projects":[]},{"name":"NLP","cat":"llm","level":"working","summary":"Text cleaning, lemmatization, TF-IDF features, sentiment and Arabic/English retrieval.","related":["Transformers","Text classification"],"projects":["news-classifier","sentiment-api","bilingual-rag"]},{"name":"AI agents","cat":"agents","level":"core","summary":"Tool-using agents that check state, ask for confirmation and re-check eligibility before acting.","related":["n8n","Tool calling","Agentic workflows"],"projects":["cancellation-agent","customer-support"]},{"name":"n8n","cat":"agents","level":"core","summary":"Multi-step workflows: triggers, routing, business rules, notifications and a dedicated error workflow.","related":["AI agents","Webhooks","JavaScript"],"projects":["hotel-ops","customer-support","cancellation-agent"]},{"name":"Tool calling","cat":"agents","level":"working","summary":"Separating conversation from deterministic actions, with an explicit eligibility check before any write.","related":["AI agents","Structured outputs"],"projects":["cancellation-agent"]},{"name":"Agentic workflows","cat":"agents","level":"working","summary":"Graph-shaped flows with validation, retries and human confirmation points.","related":["AI agents","n8n"],"projects":["cancellation-agent","customer-support"]},{"name":"LangGraph","cat":"agents","level":"learning","summary":"Currently learning: stateful agent graphs and patterns beyond a single chain.","related":["AI agents","LangChain"],"projects":[]},{"name":"Error handling","cat":"agents","level":"working","summary":"Dedicated error workflows and logging so a failed run is visible instead of silent.","related":["n8n","Testing"],"projects":["customer-support","hotel-ops"]},{"name":"FastAPI","cat":"backend","level":"core","summary":"The API layer for the RAG systems, the sentiment service and the e-commerce backend.","related":["Pydantic","REST APIs","Python"],"projects":["campaignforge","sentiment-api","ecommerce-api"]},{"name":"REST APIs","cat":"backend","level":"core","summary":"Resource design, request validation, status codes and a client that handles failures.","related":["FastAPI","Pydantic"],"projects":["ecommerce-api","sentiment-api"]},{"name":"Pydantic","cat":"backend","level":"core","summary":"Request schemas and model-output validation, the line between a generated string and usable data.","related":["FastAPI","Structured outputs"],"projects":["campaignforge","sentiment-api"]},{"name":"PostgreSQL","cat":"backend","level":"working","summary":"Relational modelling, queries and conversation memory for the cancellation agent.","related":["SQL","Redis"],"projects":["ecommerce-api","cancellation-agent","edupilot"]},{"name":"SQL","cat":"backend","level":"core","summary":"Querying, joins and relational operations, including Microsoft SQL Server in training.","related":["PostgreSQL","Pandas"],"projects":["ecommerce-api"]},{"name":"Redis","cat":"backend","level":"working","summary":"Caching for product and category reads in the e-commerce API.","related":["FastAPI","PostgreSQL"],"projects":["ecommerce-api"]},{"name":"Authentication","cat":"backend","level":"working","summary":"JWT auth and role separation between admin and customer in the e-commerce API.","related":["FastAPI","Security"],"projects":["ecommerce-api"]},{"name":"Testing","cat":"backend","level":"working","summary":"pytest suites: 91 tests on the e-commerce API, 144 on the energy system.","related":["pytest","Error handling"],"projects":["ecommerce-api","adaptive-energy"]},{"name":"Docker","cat":"backend","level":"learning","summary":"Currently learning. The e-commerce and campaign projects are Docker-ready, and Docker is not claimed as a core tool yet.","related":["FastAPI","CI/CD"],"projects":["ecommerce-api","campaignforge"]},{"name":"Streamlit","cat":"frontend","level":"core","summary":"The interface layer on the ML and NLP projects: prediction forms, plots and downloads.","related":["Python","Scikit-learn"],"projects":["network-detector","car-price","sentiment-api"]},{"name":"JavaScript","cat":"frontend","level":"working","summary":"Workflow validation, integrations and this site.","related":["n8n","HTML & CSS"],"projects":["hotel-ops","customer-support"]},{"name":"HTML & CSS","cat":"frontend","level":"working","summary":"Semantic markup, responsive layout and the design system behind this page.","related":["JavaScript"],"projects":["portfolio"]},{"name":"Next.js & TypeScript","cat":"frontend","level":"learning","summary":"Currently learning, as part of the EduPilot platform work and planned frontend depth.","related":["JavaScript","React"],"projects":["edupilot"]},{"name":"Git & GitHub","cat":"data","level":"core","summary":"Version control, branches and the GitHub Pages deployment behind this site.","related":["CI/CD"],"projects":["portfolio"]},{"name":"Colab & Kaggle","cat":"data","level":"working","summary":"Notebook environments for training and experimentation.","related":["Python","Pandas"],"projects":["car-price","network-detector"]},{"name":"Power BI & Tableau","cat":"data","level":"working","summary":"Dashboards and visual reporting from the data analysis training.","related":["Excel","EDA & visualization"],"projects":[]},{"name":"Excel & SQL Server","cat":"data","level":"working","summary":"Spreadsheet analysis and relational database work from the 11-month programme.","related":["SQL","Power BI & Tableau"],"projects":[]},{"name":"Gemini API","cat":"platform","level":"working","summary":"One of the two providers behind CampaignForge, alongside Mistral-Nemo.","related":["LLMs","Structured outputs"],"projects":["campaignforge"]},{"name":"OpenRouter","cat":"platform","level":"working","summary":"Model routing for the automation workflows and the Telegram agent.","related":["LLMs","n8n"],"projects":["customer-support","cancellation-agent"]},{"name":"Azure AI / Foundry","cat":"platform","level":"learning","summary":"Currently learning: Azure AI services and the Microsoft Foundry toolchain.","related":["LLMs"],"projects":[]},{"name":"GitHub Pages","cat":"platform","level":"working","summary":"Static hosting for this site, with a scheduled Action that refreshes the GitHub data behind the dashboard.","related":["Git & GitHub","CI/CD"],"projects":["portfolio"]},{"name":"CI/CD","cat":"platform","level":"learning","summary":"GitHub Actions for scheduled data refresh and deployment. Learning the wider pipeline practice.","related":["Git & GitHub","Docker"],"projects":["portfolio"]}],"experience":{"eyebrow":"03 · Experience & Education","title":"Learning with intent. Building along the way.","intro":"The work, the training and the degree behind it — every entry once.","items":[{"kicker":"Data Analysis & AI · Nov 2025 – Present","org":"Instant Software Solution — Data Analysis & AI Trainee · Cairo","body":["Applied Python and Object-Oriented Programming to build practical solutions and strengthen software development fundamentals. Used NumPy and Pandas for data manipulation, cleaning, transformation and exploratory data analysis, and Excel, Power BI and Tableau to analyze datasets, create visualizations and communicate data-driven insights.","Worked with Microsoft SQL Server and database concepts including SQL querying, data management and relational database operations, and applied web scraping to collect and prepare data from online sources. Hands-on machine learning across data preprocessing, feature engineering, model development and evaluation, plus deep learning and computer vision concepts applied to practical AI problems.","An 11-month intensive programme covering Python, data analysis, machine learning, deep learning, computer vision, NLP, transformers and RAG, with more than ten hands-on projects."],"badge":null},{"kicker":"AI Track · Completed Internship","org":"Tips Hindawi Edrak for AI","body":["Applied Generative AI, LLMs and retrieval-augmented generation while working on CampaignForge AI. Practical experience connecting AI models, knowledge sources and application backends."],"badge":"✦ Second-place performance — selected from 1,000+ applicants; finished 2nd top performer"},{"kicker":"Fully Funded · Nominated Place","org":"Train to Hire × Sprints","body":["Agentic AI Development programme — fully funded, nominated place; enrolled December 2026."],"badge":null},{"kicker":"90-Hour Technical Training · Completed","org":"Information Technology Institute — ITI","body":["Machine Learning and Data Science training covering machine learning, deep learning, data science and the mathematics behind them."],"badge":null},{"kicker":"Mentorship · Selected","org":"Deloitte Innovation Hub","body":["NextStep Mentorship Program — selected participant."],"badge":null},{"kicker":"Education · Expected 2027","org":"Bachelor's in Computer Science — Helwan National University, Egypt","body":["Final-year student. Focused on AI engineering, from machine learning foundations to LLM applications and intelligent automation."],"badge":null}]},"spotlight":{"eyebrow":"Graduation Project · Spotlight","name":"EduPilot AI","role":"Project Owner · AI & RAG Team Member · In Active Development","summary":"A hybrid AI learning platform with two experiences in one product: a free Global AI Tutor for learners anywhere, and a subscription University Platform that connects students, instructors and course materials inside one intelligent system.","features":[{"icon":"globe","title":"Global AI Tutor","text":"A free AI tutor for registered learners worldwide: explanations, study support and guided learning on any topic."},{"icon":"grad","title":"University AI Tutor","text":"An Arabic/English RAG tutor that answers from published course materials, with page citations and clear source labels."},{"icon":"book","title":"Smart Course Materials","text":"Course files are ingested, processed and indexed so the tutor can search them and ground every answer in the material."},{"icon":"quiz","title":"AI Quizzes & Grading","text":"Instructor-approved quizzes with MCQ and True/False auto-grading, plus AI-suggested grading for short answers."},{"icon":"calendar","title":"Campus Operations","text":"Attendance, timetable and notifications keep students and instructors in sync inside the university."},{"icon":"chart","title":"Analytics & Insights","text":"Performance analytics and audit trails help instructors see progress, weak topics and activity at a glance."}],"planned":"Planned in later versions: a coding sandbox, AI-assisted team formation, and indoor campus navigation.","tech":["RAG","LLMs","FastAPI","PostgreSQL","pgvector","Next.js"],"repo":"https://github.com/EduPilotAI-Organization/EduPilot-AI","diagram":"edupilot"},"categories":[{"id":"all","label":"All Projects"},{"id":"llm","label":"LLM & RAG"},{"id":"agents","label":"AI Agents"},{"id":"automation","label":"Automation"},{"id":"ml","label":"AI & Machine Learning"},{"id":"rl","label":"Reinforcement Learning"},{"id":"engineering","label":"Software Engineering"}],"projects":[{"id":"campaignforge","name":"CampaignForge AI","tagline":"A product brief. A complete campaign.","categories":["llm"],"labels":["Flagship","Generative AI"],"status":"Complete","tech":["Python","FastAPI","LangChain","RAG","FAISS","Gemini","Pydantic"],"repo":"https://github.com/mohamedkhaled5543/CampaignForge","featured":true,"summary":"Turns a product brief into a marketing strategy, multiple creative directions, Instagram and TikTok content, and an AI-generated advertising image. Retrieval from a marketing knowledge base keeps the strategy grounded, while a shared campaign state connects every stage.","problem":"A single product brief has to become a strategy, several creative directions, platform-specific copy and an image. Done by hand that is slow, and done by a language model alone it drifts away from the product's own documents.","solution":"A retrieval-grounded pipeline: the product's documents are embedded and searched, the retrieved context drives generation, and a shared campaign state keeps strategy, copy and visuals consistent across stages.","implementation":"I worked on model integration, the backend, knowledge-source connections, debugging and application optimization. The repository combines MiniLM embeddings and FAISS retrieval with structured LLM outputs, Pydantic validation, Mistral-Nemo / Gemini providers and a Docker-ready application.","challenges":["Keeping model output usable: structured outputs are validated with Pydantic before they reach the application.","Grounding: retrieval from a marketing knowledge base instead of free-form generation.","Provider flexibility: one integration behind both Mistral-Nemo and Gemini."],"results":[],"diagram":"campaign-rag"},{"id":"hotel-ops","name":"Smart Hotel Operations","tagline":"Five connected workflows, one operations desk.","categories":["automation"],"labels":["Automation"],"status":"Complete","tech":["n8n","Google Sheets","JavaScript","Gmail","Telegram"],"repo":"https://github.com/mohamedkhaled5543/smart-hotel-operations-automation","featured":true,"summary":"Five connected n8n workflows for reservations, room status, checkout, payment recording and daily reports. Deterministic rules where predictability matters.","problem":"Hotel operations run on rules that cannot be left to a model: rooms cannot double-book, a checkout cannot skip validation, and a payment cannot be recorded twice.","solution":"Deterministic automation instead of generation. Five connected workflows share one data layer and enforce the business rules in code.","implementation":"Built and connected the operational workflows: date-overlap availability checks, multi-room reservations, checkout validation, duplicate-payment protection and housekeeping notifications. Google Sheets is the prototype data layer. This is business-rule automation, not a live payment gateway or a claim of production hotel adoption.","challenges":["Date-overlap availability across multiple rooms and reservations.","Duplicate-payment protection at the recording step.","Keeping housekeeping and front desk in sync through notifications."],"results":[],"diagram":"hotel-automation"},{"id":"customer-support","name":"AI Customer Support","tagline":"From inbox noise to routed requests.","categories":["automation","agents"],"labels":["AI Automation"],"status":"Complete","tech":["n8n","OpenRouter","LLMs","Gmail","Google Sheets"],"repo":"https://github.com/mohamedkhaled5543/ai-customer-support-automation","featured":true,"summary":"Connected intake, support and error-handling workflows that turn incoming emails into structured requests, routed actions and customer replies.","problem":"Support email arrives unstructured and mixed. Someone has to read it, classify it, route it and reply, and a silent failure means a customer never hears back.","solution":"Three connected workflows: intake validates the message, an LLM classifies it into a structured request, routing sends it to the right action, and a dedicated error workflow makes failures visible.","implementation":"Built the workflow design and integrations: JavaScript input validation, LLM classification with a structured output parser, request-type routing, operational logging, inquiry responses and Telegram alerts. A dedicated error workflow makes failures visible rather than silent.","challenges":["Getting a parseable classification out of a model, then validating it before routing.","Making failure loud: an error workflow instead of a dropped message."],"results":[],"diagram":null},{"id":"cancellation-agent","name":"Order Cancellation Agent","tagline":"A conversation that ends in a correct state change.","categories":["agents","automation"],"labels":["Tool-Using Agent"],"status":"Complete","tech":["n8n","PostgreSQL","OpenRouter"],"repo":"https://github.com/mohamedkhaled5543/ai-order-cancellation-agent","featured":true,"summary":"A Telegram agent that checks order and payment status, asks for customer confirmation, then rechecks eligibility before updating the order.","problem":"Cancelling an order is a conversation wrapped around a rule. The agent has to talk to the customer, but the actual cancellation has to obey payment and order state exactly.","solution":"Separate the conversation from the decision. The agent gathers intent and confirmation, then a deterministic eligibility workflow decides whether the order may change.","implementation":"Built an agent workflow separating conversation from deterministic cancellation rules, with PostgreSQL conversation memory, Google Sheets order records and a dedicated eligibility-check workflow.","challenges":["Keeping memory across turns without letting the model own the business rule.","Rechecking eligibility after confirmation, because state can change mid-conversation."],"results":[],"diagram":"agent-loop"},{"id":"adaptive-energy","name":"Adaptive Energy Management","tagline":"Two agents, one battery, measured honestly.","categories":["rl","ml"],"labels":["Machine Learning · RL"],"status":"Complete","tech":["Python","Reinforcement Learning","MAPPO","Multi-Agent Systems"],"repo":"https://github.com/mohamedkhaled5543/adaptive-energy-management","featured":true,"summary":"Multi-agent reinforcement learning for adaptive energy management with battery storage. The improved MAPPO model serves 99.6% of synthetic evening-outage demand (5-seed mean), with the original model kept as baseline and 144 passing tests.","problem":"A home with a solar battery and a grid connection has to decide, minute by minute, what to store and what to draw. Two agents making that decision independently can starve the battery at the worst moment.","solution":"Multi-agent reinforcement learning where the agents learn a sharing policy, evaluated across seeds against the original model kept in the repository as the baseline.","implementation":"Baselines preserved, results measured across seeds, and claims tied to evidence: the original MAPPO stays in the repo as the comparison point instead of being overwritten by the improved model.","challenges":["Not overwriting the baseline: the comparison only means something if the old model still runs.","Variance: results are reported as a 5-seed mean rather than a single lucky run."],"results":["99.6% of synthetic evening-outage demand served by the improved model (5-seed mean).","45.9% for the original model, kept in the repository as the baseline.","144 automated tests passing."],"diagram":null},{"id":"bilingual-rag","name":"Bilingual PDF Q&A","tagline":"Ask in Arabic or English. Get the page it came from.","categories":["llm"],"labels":["RAG + NLP"],"status":"Complete","tech":["Python","Streamlit","FAISS"],"repo":"https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa","featured":false,"summary":"Arabic and English questions, document-grounded answers. A financial-filing RAG application using multilingual embeddings, FAISS and Mistral-7B.","problem":"Arabic and English questions over the same financial document, where the answer has to come from the document and not from the model's memory.","solution":"Multilingual embeddings and FAISS retrieval with a question-language response flow, so a question in either language returns an answer grounded in the retrieved passages.","implementation":"Built the retrieval pipeline and question-language response flow. Arabic questions are translated for retrieval; smaller chunks, text cleaning and table-reading prompts address financial-document ambiguity. The current example is an Apple financial filing, not a universal document-processing service.","challenges":["Cross-language retrieval: an Arabic question has to find the right English passage.","Financial tables: reading them correctly needed smaller chunks, cleaning and dedicated prompts."],"results":[],"diagram":"bilingual-rag"},{"id":"network-detector","name":"Network Attack Detector","tagline":"A threshold you can move, and see what it costs.","categories":["ml"],"labels":["Applied Machine Learning"],"status":"Complete","tech":["Scikit-learn","XGBoost","Streamlit"],"repo":"https://github.com/mohamedkhaled5543/network-attack-detector","featured":false,"summary":"Classifies network-flow records with Random Forest and XGBoost on UNSW-NB15. An adjustable threshold exposes the trade-off between missed attacks and false alarms.","problem":"Intrusion detection is a trade-off: a sensitive model catches more attacks and buries an analyst in false alarms.","solution":"Train and compare Random Forest and XGBoost, then expose the decision threshold so the cost of that trade-off is visible and adjustable.","implementation":"Built preprocessing, model comparison and the Streamlit interface. The documented evaluation uses a held-out official test split, with preprocessing fitted on training data only. Predictions and ranked high-risk flows can be downloaded as results.","challenges":["Leakage: preprocessing fitted on training data only, evaluated on the official held-out split.","Making the threshold an interface control rather than a hidden constant."],"results":["XGBoost at 0.837 test F1 and 0.96 attack recall on UNSW-NB15."],"diagram":null},{"id":"sentiment-api","name":"Sentiment Analysis API","tagline":"A model behind a contract.","categories":["ml","engineering"],"labels":["NLP + API Engineering"],"status":"Complete","tech":["FastAPI","TF-IDF","Scikit-learn","Streamlit"],"repo":"https://github.com/mohamedkhaled5543/sentiment-api","featured":false,"summary":"A FastAPI service that cleans review text, applies a saved TF-IDF vectorizer and returns sentiment with model confidence. A separate Streamlit client calls the API.","problem":"A notebook model is not a service. Something has to accept text, validate it, apply the exact training transform and return a usable result.","solution":"A FastAPI endpoint with a Pydantic request schema and a saved vectorizer, plus a separate client that handles empty input and request failures.","implementation":"Implemented text cleaning, the Pydantic request schema, saved model/vectorizer loading, and a prediction endpoint. The client validates empty input, calls the service and handles request failures. This card describes the committed implementation, not a guarantee that the old hosted API is currently online.","challenges":["Serving the saved vectorizer unchanged, so inference matches training.","Client-side failure handling, since a deployed demo can be offline."],"results":["TF-IDF + Logistic Regression sentiment classification at 90% accuracy (as reported in the repository)."],"diagram":null},{"id":"energy-predictor","name":"Energy Consumption Predictor","tagline":"The library model and the one written by hand.","categories":["ml"],"labels":["ML From First Principles"],"status":"Complete","tech":["NumPy","Gradient descent","Scikit-learn","Streamlit"],"repo":"https://github.com/mohamedkhaled5543/energy-consumption-predictor","featured":false,"summary":"Compares scikit-learn linear regression with a from-scratch gradient-descent model for building energy consumption, with side-by-side predictions and convergence plots.","problem":"Using a library regressor teaches the API, not the algorithm. The point here is to show the learning process itself.","solution":"Two models on the same features: the scikit-learn implementation and a gradient-descent version written from scratch, compared side by side.","implementation":"Implemented feature preparation for building inputs, including occupancy and appliance ratios, scaling and categorical encoding. The app compares the two saved models and plots the recorded training loss and coefficients, making the underlying learning process visible.","challenges":["Feature preparation: occupancy and appliance ratios had to be derived before either model could run.","Keeping both models on identical inputs so the comparison is fair."],"results":[],"diagram":null},{"id":"car-price","name":"Used Car Price Predictor","tagline":"Eight thousand listings, one estimate.","categories":["ml"],"labels":["Applied Regression"],"status":"Complete","tech":["Random Forest","Pandas","Feature engineering","Streamlit"],"repo":"https://github.com/mohamedkhaled5543/car_price_model","featured":false,"summary":"A regression project using CarDekho listings, feature engineering and model comparison. A Streamlit app rebuilds the training features to estimate a used car's price in Indian rupees.","problem":"Used car prices depend on features that are not in the listing directly: age, power relative to engine size, and the condition of the market it was listed in.","solution":"Engineer the missing features, compare models, then serve the chosen one through an interface that rebuilds the training features at prediction time.","implementation":"Built data preparation, car-age and power-to-engine features, model comparison and an interactive prediction interface. The app loads a model bundle with its encoder, scaler and feature order. Its displayed tree-prediction spread is an ensemble diagnostic, not a guaranteed market-price interval.","challenges":["Feature parity between training and serving: the app rebuilds car age and ratios the same way.","Keeping the encoder, scaler and feature order together in one model bundle."],"results":["Random Forest R² 0.92 on 8K+ CarDekho listings (as reported in the repository)."],"diagram":null},{"id":"news-classifier","name":"News Text Classification","tagline":"Which words moved the prediction.","categories":["ml"],"labels":["Explainable NLP"],"status":"Complete","tech":["NLTK","TF-IDF","Linear SVM","Scikit-learn"],"repo":"https://github.com/mohamedkhaled5543/Fake-News-Detection","featured":false,"summary":"A Streamlit NLP application comparing Logistic Regression and Linear SVM on news text, with preprocessing, TF-IDF features and the words influencing each prediction.","problem":"A classification score with no explanation is hard to trust and easy to misread as a truth judgement.","solution":"Compare two linear models on TF-IDF features and surface the words that drove each prediction, with the limits stated plainly.","implementation":"Built a text-cleaning and lemmatization pipeline, saved model loading, model selection and feature-contribution views. The model learns patterns in a historical news dataset. It is not a fact-checker; its SVM score is not a calibrated probability and performance can shift with other topics or sources.","challenges":["Preprocessing: cleaning and lemmatization before TF-IDF, consistently at training and inference.","Being explicit that a pattern classifier is not a fact-checker."],"results":[],"diagram":null},{"id":"ecommerce-api","name":"E-Commerce API","tagline":"Stock that cannot be sold twice.","categories":["engineering"],"labels":["Team Backend Project"],"status":"Complete","tech":["FastAPI","PostgreSQL","Redis","JWT"],"repo":"https://github.com/mohamedkhaled5543/E-commerce","featured":false,"summary":"A Docker-ready e-commerce backend API with FastAPI, PostgreSQL, Redis caching and JWT authentication, built as a four-member DSC 306 group project.","problem":"A shop backend has to keep accounts, products, carts and orders consistent while several people are buying the same stock.","solution":"A layered FastAPI service over PostgreSQL with Redis caching for reads, JWT authentication with roles, and a test suite that covers the flows.","implementation":"A group project, not solo work: the repository README divides responsibilities across four members, covering authentication and security, products and categories with Redis caching, orders and cart, and a pytest suite with a monitoring dashboard. This card describes the shared system; my confirmed individual scope within the team will be added to this note.","challenges":["Stock handling that cannot sell the same item twice.","Cache coherence between Redis and PostgreSQL on product reads."],"results":["91 automated tests passing (as reported in the repository)."],"diagram":null}],"diagrams":{"campaign-rag":{"title":"CampaignForge · retrieval pipeline","note":"Documents to grounded campaign, with validation before anything reaches the app.","nodes":[{"id":"brief","label":"Product brief","kind":"input"},{"id":"docs","label":"Product documents","kind":"input"},{"id":"chunk","label":"Chunking","kind":"process"},{"id":"embed","label":"MiniLM embeddings","kind":"process"},{"id":"faiss","label":"FAISS index","kind":"store"},{"id":"retrieve","label":"Retrieval","kind":"process"},{"id":"llm","label":"LLM · Mistral-Nemo / Gemini","kind":"model"},{"id":"validate","label":"Pydantic validation","kind":"guard"},{"id":"state","label":"Shared campaign state","kind":"store"},{"id":"out","label":"Strategy · copy · image","kind":"output"}],"edges":[["docs","chunk"],["chunk","embed"],["embed","faiss"],["brief","retrieve"],["faiss","retrieve"],["retrieve","llm"],["llm","validate"],["validate","state"],["brief","state"],["state","out"]]},"agent-loop":{"title":"Order Cancellation Agent · decision loop","note":"Conversation is the model's job. The state change is not.","nodes":[{"id":"user","label":"Telegram message","kind":"input"},{"id":"agent","label":"Agent","kind":"model"},{"id":"mem","label":"PostgreSQL memory","kind":"store"},{"id":"check","label":"Order + payment check","kind":"process"},{"id":"confirm","label":"Customer confirmation","kind":"process"},{"id":"rules","label":"Eligibility rules","kind":"guard"},{"id":"write","label":"Order updated","kind":"output"}],"edges":[["user","agent"],["agent","mem"],["agent","check"],["check","confirm"],["confirm","rules"],["rules","write"]]},"hotel-automation":{"title":"Smart Hotel Operations · five workflows","note":"Deterministic rules where a wrong answer costs a room or a payment.","nodes":[{"id":"req","label":"Reservation request","kind":"input"},{"id":"avail","label":"Date-overlap check","kind":"guard"},{"id":"book","label":"Multi-room booking","kind":"process"},{"id":"checkout","label":"Checkout validation","kind":"guard"},{"id":"pay","label":"Payment recording","kind":"process"},{"id":"dup","label":"Duplicate guard","kind":"guard"},{"id":"house","label":"Housekeeping alerts","kind":"output"},{"id":"report","label":"Daily report","kind":"output"}],"edges":[["req","avail"],["avail","book"],["book","checkout"],["checkout","pay"],["pay","dup"],["checkout","house"],["pay","report"]]},"bilingual-rag":{"title":"Bilingual PDF Q&A · cross-language retrieval","note":"An Arabic question has to find the English passage before it can answer.","nodes":[{"id":"q","label":"Question · AR / EN","kind":"input"},{"id":"tr","label":"Query translation","kind":"process"},{"id":"emb","label":"Multilingual embeddings","kind":"process"},{"id":"idx","label":"FAISS index","kind":"store"},{"id":"top","label":"Top passages","kind":"process"},{"id":"llm","label":"Mistral-7B","kind":"model"},{"id":"ans","label":"Answer + cited passage","kind":"output"}],"edges":[["q","tr"],["tr","emb"],["emb","idx"],["idx","top"],["top","llm"],["llm","ans"]]},"edupilot":{"title":"EduPilot AI · course-grounded tutor","note":"Published course material only, with the page cited.","nodes":[{"id":"file","label":"Course files","kind":"input"},{"id":"ingest","label":"Ingest + index","kind":"process"},{"id":"pg","label":"pgvector store","kind":"store"},{"id":"q","label":"Student question","kind":"input"},{"id":"ret","label":"Retrieval","kind":"process"},{"id":"tutor","label":"LLM tutor","kind":"model"},{"id":"cite","label":"Answer + page citation","kind":"output"},{"id":"quiz","label":"Instructor-approved quiz","kind":"output"}],"edges":[["file","ingest"],["ingest","pg"],["q","ret"],["pg","ret"],["ret","tutor"],["tutor","cite"],["file","quiz"]]}},"library":{"eyebrow":"04 · ML & NLP Library","title":"Every model. One click away.","intro":"The full Machine Learning and NLP collection. Open a section and pick any project — every card links straight to its repository.","groups":[{"id":"ml","icon":"ml","name":"Machine Learning Projects","items":[{"name":"network-attack-detector","repo":"https://github.com/mohamedkhaled5543/network-attack-detector","desc":"ML intrusion detection on UNSW-NB15; XGBoost at 0.837 test F1 and 0.96 attack recall, with a live Streamlit app.","tech":"Python · XGBoost · Streamlit"},{"name":"student-score-regression","repo":"https://github.com/mohamedkhaled5543/student-score-regression","desc":"Regression model comparison (Linear, Ridge, SVR, Random Forest) with preprocessing and tuning.","tech":"Python · Scikit-learn · Regression"},{"name":"loan-default-predictor","repo":"https://github.com/mohamedkhaled5543/loan-default-predictor","desc":"Calibrated decision-tree risk prediction at 96.5% accuracy with a Plotly Streamlit dashboard.","tech":"Python · Decision Trees · Plotly"},{"name":"energy-consumption-predictor","repo":"https://github.com/mohamedkhaled5543/energy-consumption-predictor","desc":"Sklearn Linear Regression benchmarked against a from-scratch gradient descent implementation.","tech":"Python · Linear Regression · Gradient Descent"},{"name":"car_price_model","repo":"https://github.com/mohamedkhaled5543/car_price_model","desc":"Used-car price prediction on 8K+ CarDekho listings; Random Forest R² 0.92 with a Streamlit app.","tech":"Python · Random Forest · Streamlit"},{"name":"car-price-predictor","repo":"https://github.com/mohamedkhaled5543/car-price-predictor","desc":"Streamlit prediction app serving a bundled model, scaler and encoder with joblib.","tech":"Python · Joblib · Streamlit"},{"name":"intern-ml","repo":"https://github.com/mohamedkhaled5543/intern-ml","desc":"Applied search ranking and discoverability notebooks on anonymized search data (FlyRank ML internship).","tech":"Python · Machine Learning · Search Ranking"},{"name":"adaptive-energy-management","repo":"https://github.com/mohamedkhaled5543/adaptive-energy-management","desc":"Multi-agent reinforcement learning (improved MAPPO) for battery storage and outage resilience; 144 tests.","tech":"Python · RL · MAPPO"},{"name":"Fake-News-Detection","repo":"https://github.com/mohamedkhaled5543/Fake-News-Detection","desc":"TF-IDF + ML classification of news articles as real or fake.","tech":"Python · TF-IDF · NLTK"},{"name":"sentiment-api","repo":"https://github.com/mohamedkhaled5543/sentiment-api","desc":"TF-IDF + Logistic Regression sentiment analysis at 90% accuracy, served as a FastAPI service.","tech":"Python · FastAPI · NLP"}]},{"id":"nlp","icon":"nlp","name":"NLP Projects","items":[{"name":"bilingual-rag-pdf-qa","repo":"https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa","desc":"Ask a PDF in Arabic or English; multilingual embeddings and FAISS retrieval with cited sources.","tech":"Python · RAG · FAISS · Mistral-7B"},{"name":"sentiment-api","repo":"https://github.com/mohamedkhaled5543/sentiment-api","desc":"Sentiment analysis API (TF-IDF + Logistic Regression, 90% accuracy) with a Streamlit front end.","tech":"Python · FastAPI · NLP"},{"name":"Fake-News-Detection","repo":"https://github.com/mohamedkhaled5543/Fake-News-Detection","desc":"NLP pipeline classifying news as real or fake with TF-IDF, NLTK and Scikit-learn.","tech":"Python · NLTK · TF-IDF"},{"name":"CampaignForge","repo":"https://github.com/mohamedkhaled5543/CampaignForge","desc":"LLM + RAG marketing campaign generation with structured outputs and platform-specific content.","tech":"Python · LangChain · RAG · LLMs"},{"name":"ai-customer-support-automation","repo":"https://github.com/mohamedkhaled5543/ai-customer-support-automation","desc":"LLM classification and routing of customer emails with structured outputs and error alerts.","tech":"n8n · LLM Agents · Structured Output"}]}]},"contact":{"eyebrow":"06 · Let's Connect","title":"Good ideas deserve good engineering.","body":"Have an AI project in mind, an internship opportunity, or something worth building together? I'd like to hear about it.","note":"Email opens your mail app. No tracking, no form collecting your details."},"learning":["LangGraph & agentic patterns","Docker","Next.js & TypeScript","Azure AI / Microsoft Foundry"]}</script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
