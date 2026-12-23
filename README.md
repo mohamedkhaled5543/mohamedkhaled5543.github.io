@@ -40,7 +40,7 @@ After editing, run `node build.mjs` and commit both the JSON and the regenerated
 
 ## Automation
 
-`.github/workflows/update-github-data.yml` runs daily, on demand, and on a `repository_dispatch` event of type `repo-updated`. It fetches the public repositories, validates the result, writes `github.json`, rebuilds the page and commits if anything changed. GitHub Pages then republishes automatically.
+`.github/workflows/update-github-data.yml` runs daily at 04:17 UTC, and whenever `fetch-github.mjs` or the workflow itself changes. It fetches the public repositories, validates the result, writes `github.json`, rebuilds the page and commits as `github-actions[bot]` when anything changed. GitHub Pages then republishes automatically. The workflow also declares `workflow_dispatch` and a `repository_dispatch` hook.
 
 To trigger it the moment a repository changes, add a webhook on the source repository pointing at:
 
