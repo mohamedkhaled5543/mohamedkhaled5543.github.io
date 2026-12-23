@@ -1,0 +1,65 @@
+name: Update GitHub data
+
+on:
+  schedule:
+    # Daily at 04:17 UTC. Off the hour so it does not queue with everyone else.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "fetch-github.mjs"
+      - ".github/workflows/update-github-data.yml"
+  repository_dispatch:
+    types: [repo-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-data
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch repositories and statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: mohamedkhaled5543
+        run: node fetch-github.mjs
+
+      - name: Validate the generated snapshot
+        run: |
+          node -e "
+          const d = require('./github.json');
+          if (!d || !Array.isArray(d.repos) || d.repos.length === 0) throw new Error('snapshot has no repositories');
+          if (typeof d.totals?.repos !== 'number') throw new Error('snapshot totals missing');
+          const bad = d.repos.filter(r => !r.name || !r.html_url);
+          if (bad.length) throw new Error('snapshot rows missing name or url');
+          console.log('snapshot ok:', d.repos.length, 'repos,', d.totals.stars, 'stars');
+          "
+
+      - name: Rebuild the page from content data
+        run: node build.mjs
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- github.json index.html; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github.json index.html
+          git commit -m "chore: refresh GitHub data"
+          git push
