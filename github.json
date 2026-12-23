@@ -1,0 +1,515 @@
+{
+  "generated_at": "2026-12-23T22:50:58.418Z",
+  "source": "github-rest-api",
+  "user": {
+    "login": "mohamedkhaled5543",
+    "name": "Mohamed Khaled Eissa",
+    "html_url": "https://github.com/mohamedkhaled5543",
+    "public_repos": 27,
+    "followers": 2,
+    "created_at": "2025-07-07T15:48:21Z"
+  },
+  "totals": {
+    "repos": 27,
+    "tracked": 27,
+    "stars": 1,
+    "forks": 1,
+    "languages": [
+      "HTML",
+      "Java",
+      "Jupyter Notebook",
+      "Python",
+      "TypeScript"
+    ]
+  },
+  "repos": [
+    {
+      "name": "portfolio-preview",
+      "description": "Staging preview of mohamedkhaled5543.github.io - not the live site",
+      "html_url": "https://github.com/mohamedkhaled5543/portfolio-preview",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T22:50:12Z",
+      "updated_at": "2026-12-23T22:50:16Z",
+      "created_at": "2026-12-23T22:48:58Z"
+    },
+    {
+      "name": "mohamedkhaled5543.github.io",
+      "description": "Mohamed Khaled Eissa | AI Engineer, Generative AI and AI Automation. Personal portfolio.",
+      "html_url": "https://github.com/mohamedkhaled5543/mohamedkhaled5543.github.io",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T22:38:12Z",
+      "updated_at": "2026-12-07T10:28:24Z",
+      "created_at": "2026-11-23T20:33:46Z"
+    },
+    {
+      "name": "adaptive-energy-management",
+      "description": "A Reinforcement Learning-based multi-agent energy management system integrating renewable energy generation, battery storage, electricity demand, and grid interaction to optimize operational cost, emissions, and reliability.",
+      "html_url": "https://github.com/mohamedkhaled5543/adaptive-energy-management",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T15:41:59Z",
+      "updated_at": "2026-12-23T16:42:08Z",
+      "created_at": "2026-12-07T17:40:13Z"
+    },
+    {
+      "name": "ai-lead-qualification",
+      "description": "AI lead qualification and sales automation: n8n workflow scoring leads HOT/WARM/COLD by intent, budget fit and urgency, with structured LLM outputs, memory, follow-up routing and a SaaS-style dashboard GUI.",
+      "html_url": "https://github.com/mohamedkhaled5543/ai-lead-qualification",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-19T22:31:45Z",
+      "updated_at": "2026-12-19T22:27:33Z",
+      "created_at": "2026-12-19T22:21:17Z"
+    },
+    {
+      "name": "E-commerce",
+      "description": "E-commerce backend API with FastAPI, PostgreSQL, Redis and JWT auth. Docker-ready DSC 306 group project.",
+      "html_url": "https://github.com/mohamedkhaled5543/E-commerce",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "docker",
+        "fastapi",
+        "jwt",
+        "postgresql",
+        "python",
+        "redis"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-19T22:00:50Z",
+      "updated_at": "2026-11-23T19:39:07Z",
+      "created_at": "2026-05-14T14:37:10Z"
+    },
+    {
+      "name": "mohamedkhaled5543",
+      "description": "",
+      "html_url": "https://github.com/mohamedkhaled5543/mohamedkhaled5543",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-19T20:34:23Z",
+      "updated_at": "2026-11-23T19:16:54Z",
+      "created_at": "2026-11-23T19:16:52Z"
+    },
+    {
+      "name": "library-book-metadata-dataset",
+      "description": "A reproducible data wrangling project for collecting and structuring library book metadata.",
+      "html_url": "https://github.com/mohamedkhaled5543/library-book-metadata-dataset",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 1,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-06T18:31:21Z",
+      "updated_at": "2026-11-27T20:29:08Z",
+      "created_at": "2026-11-26T13:22:12Z"
+    },
+    {
+      "name": "LibraryBookMetadataProject",
+      "description": "A university project to collect, clean, integrate, and validate library book metadata from MIT OpenCourseWare, Open Library, and Google Books.",
+      "html_url": "https://github.com/mohamedkhaled5543/LibraryBookMetadataProject",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-27T20:25:56Z",
+      "updated_at": "2026-11-27T20:25:56Z",
+      "created_at": "2026-11-27T20:25:54Z"
+    },
+    {
+      "name": "portofolio",
+      "description": "Personal portfolio website built with TypeScript.",
+      "html_url": "https://github.com/mohamedkhaled5543/portofolio",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "portfolio",
+        "typescript",
+        "website"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-23T20:39:52Z",
+      "updated_at": "2026-11-23T19:42:30Z",
+      "created_at": "2026-09-23T17:22:02Z"
+    },
+    {
+      "name": "Fake-News-Detection",
+      "description": "An NLP-based Fake News Detection system using TF-IDF and Machine Learning to classify news articles as real or fake. Built with Python, Pandas, NLTK, and Scikit-learn.",
+      "html_url": "https://github.com/mohamedkhaled5543/Fake-News-Detection",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fake-news-detection",
+        "machine-learning",
+        "nlp",
+        "scikit-learn",
+        "streamlit",
+        "tfidf"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-19T13:12:51Z",
+      "updated_at": "2026-11-23T19:31:33Z",
+      "created_at": "2026-11-19T13:08:49Z"
+    },
+    {
+      "name": "CampaignForge",
+      "description": "AI-powered marketing campaign generator using LLMs, RAG, and strategic content generation.",
+      "html_url": "https://github.com/mohamedkhaled5543/CampaignForge",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fastapi",
+        "generative-ai",
+        "langchain",
+        "llm",
+        "marketing",
+        "python",
+        "rag"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-16T19:19:28Z",
+      "updated_at": "2026-11-23T19:18:21Z",
+      "created_at": "2026-10-07T01:29:28Z"
+    },
+    {
+      "name": "bilingual-rag-pdf-qa",
+      "description": "Bilingual (Arabic + English) RAG system for asking questions about PDFs with cited sources. Mistral-7B, multilingual embeddings, FAISS.",
+      "html_url": "https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "arabic",
+        "faiss",
+        "llm",
+        "nlp",
+        "python",
+        "rag"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-24T18:06:07Z",
+      "updated_at": "2026-11-23T19:35:01Z",
+      "created_at": "2026-09-24T16:34:39Z"
+    },
+    {
+      "name": "car_price_model",
+      "description": "Used car price prediction on 8K+ CarDekho listings. Random Forest R2 0.92, with a Streamlit app.",
+      "html_url": "https://github.com/mohamedkhaled5543/car_price_model",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "machine-learning",
+        "python",
+        "random-forest",
+        "regression",
+        "streamlit"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-20T14:13:29Z",
+      "updated_at": "2026-11-23T19:38:35Z",
+      "created_at": "2026-09-20T13:55:17Z"
+    },
+    {
+      "name": "network-attack-detector",
+      "description": "Machine learning network intrusion detection on UNSW-NB15 (Random Forest + XGBoost) with a live Streamlit app.",
+      "html_url": "https://github.com/mohamedkhaled5543/network-attack-detector",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "cybersecurity",
+        "intrusion-detection",
+        "machine-learning",
+        "python",
+        "streamlit",
+        "xgboost"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-19T15:25:50Z",
+      "updated_at": "2026-11-23T19:30:38Z",
+      "created_at": "2026-09-19T15:11:07Z"
+    },
+    {
+      "name": "ai-customer-support-automation",
+      "description": "End-to-end AI customer support automation in n8n: email classification, routing, logging, notifications and error alerts.",
+      "html_url": "https://github.com/mohamedkhaled5543/ai-customer-support-automation",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai",
+        "automation",
+        "customer-support",
+        "llm",
+        "n8n"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-19T14:36:27Z",
+      "updated_at": "2026-11-23T19:32:42Z",
+      "created_at": "2026-08-16T23:00:17Z"
+    },
+    {
+      "name": "smart-hotel-operations-automation",
+      "description": "Automated hotel operations system built with n8n, Google Sheets, Gmail, Telegram, and Google Forms.",
+      "html_url": "https://github.com/mohamedkhaled5543/smart-hotel-operations-automation",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "google-sheets",
+        "hotel-management-system",
+        "n8n",
+        "telegram"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-07T14:30:56Z",
+      "updated_at": "2026-11-23T19:33:14Z",
+      "created_at": "2026-09-07T14:08:19Z"
+    },
+    {
+      "name": "intern-ml",
+      "description": "FlyRank ML internship workspace: applied search ranking and discoverability notebooks on anonymized search data.",
+      "html_url": "https://github.com/mohamedkhaled5543/intern-ml",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "internship",
+        "jupyter-notebook",
+        "machine-learning",
+        "search-ranking"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-02T16:43:57Z",
+      "updated_at": "2026-11-23T19:41:34Z",
+      "created_at": "2026-09-01T15:01:21Z"
+    },
+    {
+      "name": "student-score-regression",
+      "description": "Regression models comparing LR, Ridge, SVR, RF on student scores",
+      "html_url": "https://github.com/mohamedkhaled5543/student-score-regression",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "machine-learning",
+        "python",
+        "regression",
+        "scikit-learn"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-02T15:26:51Z",
+      "updated_at": "2026-12-07T10:27:39Z",
+      "created_at": "2026-09-02T15:23:34Z"
+    },
+    {
+      "name": "AI-Project-Gallery",
+      "description": "This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts.",
+      "html_url": "https://github.com/mohamedkhaled5543/AI-Project-Gallery",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-26T18:32:52Z",
+      "updated_at": "2026-09-02T12:33:48Z",
+      "created_at": "2026-09-02T12:33:48Z"
+    },
+    {
+      "name": "hadoop-tasks",
+      "description": "Java Hadoop MapReduce jobs: reduce-side payroll join and department analytics, built for a Cloudera VM.",
+      "html_url": "https://github.com/mohamedkhaled5543/hadoop-tasks",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "big-data",
+        "hadoop",
+        "java",
+        "mapreduce"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-22T13:58:59Z",
+      "updated_at": "2026-11-23T19:41:06Z",
+      "created_at": "2026-08-22T13:55:52Z"
+    },
+    {
+      "name": "ai-order-cancellation-agent",
+      "description": "n8n AI agent handling Telegram order cancellations end-to-end with business-rule checks and Postgres chat memory.",
+      "html_url": "https://github.com/mohamedkhaled5543/ai-order-cancellation-agent",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai-agents",
+        "automation",
+        "llm",
+        "n8n",
+        "telegram-bot-ai-assistant"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-18T23:54:31Z",
+      "updated_at": "2026-11-23T19:35:32Z",
+      "created_at": "2026-08-18T23:50:49Z"
+    },
+    {
+      "name": "n8n-automation-projects",
+      "description": "my n8n workflows",
+      "html_url": "https://github.com/mohamedkhaled5543/n8n-automation-projects",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "n8n",
+        "python",
+        "workflows"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-16T23:42:47Z",
+      "updated_at": "2026-11-23T19:34:27Z",
+      "created_at": "2026-07-03T11:54:12Z"
+    },
+    {
+      "name": "sentiment-api",
+      "description": "FastAPI sentiment analysis API (TF-IDF + Logistic Regression, 90% accuracy) deployed on FastAPI Cloud, with a Streamlit front end.",
+      "html_url": "https://github.com/mohamedkhaled5543/sentiment-api",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fastapi",
+        "nlp",
+        "python",
+        "scikit-learn",
+        "sentiment-analysis",
+        "streamlit"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-16T16:45:58Z",
+      "updated_at": "2026-11-23T19:36:07Z",
+      "created_at": "2026-08-16T15:07:02Z"
+    },
+    {
+      "name": "loan-default-predictor",
+      "description": "Loan default risk prediction with a calibrated decision tree (96.5% accuracy) and a neon Streamlit dashboard with Plotly visuals.",
+      "html_url": "https://github.com/mohamedkhaled5543/loan-default-predictor",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "decision-trees",
+        "machine-learning",
+        "plotly",
+        "python",
+        "streamlit"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-08T17:30:01Z",
+      "updated_at": "2026-11-23T19:36:37Z",
+      "created_at": "2026-08-08T11:10:52Z"
+    },
+    {
+      "name": "energy-consumption-predictor",
+      "description": "Building energy consumption predictor comparing sklearn Linear Regression against a from-scratch gradient descent implementation, with a Streamlit app.",
+      "html_url": "https://github.com/mohamedkhaled5543/energy-consumption-predictor",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "linear-regression",
+        "machine-learning",
+        "python",
+        "streamlit"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-07-27T08:53:04Z",
+      "updated_at": "2026-11-23T19:37:04Z",
+      "created_at": "2026-07-25T14:35:59Z"
+    },
+    {
+      "name": "car-price-predictor",
+      "description": "Used car price prediction Streamlit app using a bundled model, scaler and encoder (joblib).",
+      "html_url": "https://github.com/mohamedkhaled5543/car-price-predictor",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "machine-learning",
+        "python",
+        "regression",
+        "streamlit"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-07-26T14:54:57Z",
+      "updated_at": "2026-11-23T19:37:34Z",
+      "created_at": "2026-07-26T14:36:23Z"
+    },
+    {
+      "name": "project-ai",
+      "description": "AI project experiments.",
+      "html_url": "https://github.com/mohamedkhaled5543/project-ai",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "artificial-intelligence",
+        "python"
+      ],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-12-07T09:05:13Z",
+      "updated_at": "2026-11-23T19:42:53Z",
+      "created_at": "2025-12-07T09:03:58Z"
+    }
+  ]
+}
