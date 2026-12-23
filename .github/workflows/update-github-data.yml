@@ -1,3 +1,5 @@
+# Refreshes github.json from the GitHub REST API, rebuilds index.html, and commits
+# when anything changed. Runs daily, on demand, and on a repository_dispatch event.
 name: Update GitHub data
 
 on:
