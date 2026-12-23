@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * Refresh github.json from the GitHub REST API.
- * Run by .github/workflows/update-github-data.yml on a schedule, and locally
- * with: GITHUB_TOKEN=... node scripts/fetch-github.mjs
+ * Run by .github/workflows/update-github-data.yml daily at 04:17 UTC and on changes
+ * to this script. Can also be run locally
+ * with: GITHUB_TOKEN=... node fetch-github.mjs
  *
  * Only public data is read. Nothing here is invented: if the API fails, the
  * script exits non-zero and the workflow leaves the last good snapshot alone.
