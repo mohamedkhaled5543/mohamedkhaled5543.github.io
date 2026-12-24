@@ -85,7 +85,7 @@ function topbar() {
     ${data.nav.map((n) => `<a href="${attr(n.href)}">${esc(n.label)}</a>`).join("\n    ")}
   </nav>
   <div class="topbar-actions">
-    <a class="btn btn-glass btn-sm" href="${attr(cv)}" download>Download CV</a>
+    <a class="btn btn-glass btn-sm" href="${attr(cv)}" target="_blank" rel="noopener">Download CV</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
       <span></span><span></span>
     </button>
@@ -109,7 +109,7 @@ function hero() {
         <p class="pitch">${esc(p.pitch)}</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#work">Explore Projects <span aria-hidden="true">→</span></a>
-          <a class="btn btn-glass" href="${attr(cv)}" download>Download CV <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-glass" href="${attr(cv)}" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↓</span></a>
           <a class="btn btn-glass" href="#contact">Contact Me</a>
         </div>
         <div class="hero-meta">
@@ -378,7 +378,7 @@ function contact() {
       <div class="contact-actions">
         <a class="btn btn-primary" href="mailto:${attr(p.email)}">Write me an email ↗</a>
         <button class="btn btn-glass" id="copy-email" data-email="${attr(p.email)}">Copy email ⧉</button>
-        <a class="btn btn-glass" href="${attr(cv)}" download>Download CV ↓</a>
+        <a class="btn btn-glass" href="${attr(cv)}" target="_blank" rel="noopener">Download CV ↓</a>
       </div>
       <div class="contact-links">
         <a href="${attr(p.github)}" target="_blank" rel="noopener">GitHub ↗</a>
@@ -400,7 +400,7 @@ function footer() {
       <a href="${attr(p.github)}" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="${attr(p.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="mailto:${attr(p.email)}">Email ↗</a>
-      <a href="${attr(cv)}" download>CV ↓</a>
+      <a href="${attr(cv)}" target="_blank" rel="noopener">CV ↓</a>
       <a class="to-top" href="#top">Back to top ↑</a>
     </div>
   </div>

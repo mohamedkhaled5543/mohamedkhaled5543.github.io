@@ -629,7 +629,7 @@ const COMMANDS = {
     termLine("  experience   training and education");
     termLine("  github       repositories and profile");
     termLine("  contact      how to reach him");
-    termLine("  cv           download the one-page CV");
+    termLine("  cv           open the two-page CV");
     termLine("  whoami       the short version");
     termLine("  clear        wipe the screen");
     termLine("Tab completes a command. Arrow up repeats the last one.", "hint");
@@ -699,11 +699,12 @@ const COMMANDS = {
     termLine("LinkedIn  " + DATA.profile.linkedin);
   },
   cv() {
-    termLine("One page, PDF: " + DATA.profile.cv);
+    termLine("Two pages, PDF: " + DATA.profile.cv);
     termRich("out", (d) => {
       const a = document.createElement("a");
       a.href = DATA.profile.cv;
-      a.download = "";
+      a.target = "_blank";
+      a.rel = "noopener";
       a.textContent = "Download " + DATA.profile.cv;
       d.appendChild(a);
     });
