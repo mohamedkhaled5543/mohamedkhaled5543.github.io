@@ -78,6 +78,35 @@
 .lead-shot-link img{width:100%;height:170px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:14px}
 @media(max-width:860px){.lab-grid,.lead-grid{grid-template-columns:1fr}}
 </style>
+
+<style id="explore-style">
+.gated-hidden{display:none!important}
+.room-reveal{animation:roomIn .7s var(--ease) both}
+@keyframes roomIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.room-reveal{animation:none}}
+.mission-progress{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-bottom:1.4rem;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.mission-bar{flex:1;min-width:140px;height:8px;border-radius:99px;background:rgba(120,170,255,.14);overflow:hidden}
+.mission-bar i{display:block;height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .5s var(--ease)}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.room{position:relative;text-align:left;font:inherit;color:var(--ink);border:1px solid var(--line);background:var(--panel);border-radius:var(--r-lg);padding:1.5rem;cursor:pointer;transition:all .25s var(--ease);overflow:hidden}
+.room::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:70%;background:radial-gradient(ellipse,rgba(34,211,238,.16),transparent 70%);opacity:0;transition:opacity .3s}
+.room:hover{border-color:var(--cyan);transform:translateY(-4px)}
+.room:hover::after{opacity:1}
+.room-num{font-family:var(--mono);color:var(--cyan-soft);font-size:.85rem}
+.room-state{float:right;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);border:1px solid var(--line);padding:.22rem .6rem;border-radius:999px}
+.room.explored .room-state{color:var(--ok);border-color:rgba(52,211,153,.45)}
+.room.next-up{border-color:rgba(34,211,238,.55);box-shadow:0 0 0 1px rgba(34,211,238,.25),var(--shadow)}
+.room h3{font-size:1.35rem;margin:.7rem 0 .5rem}
+.room p{color:var(--muted);font-size:.95rem}
+.room-enter{display:inline-block;margin-top:1.1rem;color:var(--cyan-soft);font-weight:600}
+.room.explored .room-enter{color:var(--ok)}
+.mission-done{margin-top:1.4rem;color:var(--muted);border:1px dashed rgba(52,211,153,.45);border-radius:14px;padding:1rem 1.2rem}
+.next-door{display:flex;justify-content:center;padding:0 0 1rem}
+.next-door button{font:inherit;font-weight:600;color:#04121f;background:var(--grad);border:0;padding:.85rem 1.7rem;border-radius:999px;cursor:pointer;transition:transform .2s var(--ease)}
+.next-door button:hover{transform:translateY(-2px)}
+@media(max-width:900px){.room-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.room-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -121,7 +150,7 @@
         </p>
         <p class="pitch">From language models to systems that work. I'm Mohamed Khaled — I build AI applications that connect knowledge, models and tools to solve practical problems. Built with purpose. Evaluated honestly.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#work">Explore Projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn-primary" href="#explore">Start Exploring <span aria-hidden="true">→</span></a>
           <a class="btn btn-glass" href="Mohamed_Khaled_Eissa_AI_Engineer_CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↓</span></a>
           <a class="btn btn-glass" href="#contact">Contact Me</a>
         </div>
@@ -161,7 +190,55 @@
       <div class="stat reveal d2"><b>2×</b><span>selected · Deloitte NextStep Mentorship &amp; Sprints Agentic AI</span></div>
       <div class="stat reveal d3"><b>2nd</b><span>top performer · Tips Hindawi Edrak for AI, from 1,000+ applicants</span></div>
     </div>
-    <a class="scroll-cue" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+    <a class="scroll-cue" href="#explore">Choose your mission <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<section class="section" id="explore">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">✦ Guided Exploration</p>
+      <h2 class="section-title">Choose your mission. <em>Nothing is dumped on you.</em></h2>
+      <p class="section-sub">Six rooms. Each one opens only when you enter it — play with the systems, open the projects, check the proof, then decide. In a hurry? There is a fast path.</p>
+    </div>
+    <div class="mission-progress" aria-live="polite">
+      <span id="mission-count">Explored 0 / 6 rooms</span>
+      <div class="mission-bar"><i id="mission-bar-fill"></i></div>
+      <button type="button" class="ex-chip" id="view-all">View everything at once</button>
+    </div>
+    <div class="room-grid">
+      <button type="button" class="room reveal" data-room="about" aria-expanded="false">
+        <span class="room-num">01</span><span class="room-state">Locked</span>
+        <h3>Who am I?</h3><p>The short version: how I think, what I build, and why honest evaluation matters to me.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+      <button type="button" class="room reveal d1" data-room="lab" aria-expanded="false">
+        <span class="room-num">02</span><span class="room-state">Locked</span>
+        <h3>The AI Lab</h3><p>Don't read about the systems — play with them. A neural skill map, a RAG pipeline, and a live lead-scoring demo.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+      <button type="button" class="room reveal d2" data-room="work" aria-expanded="false">
+        <span class="room-num">03</span><span class="room-state">Locked</span>
+        <h3>Selected Work</h3><p>Fourteen projects, each linked to its source. EduPilot AI and LeadPulse AI lead the way.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+      <button type="button" class="room reveal" data-room="skills" aria-expanded="false">
+        <span class="room-num">04</span><span class="room-state">Locked</span>
+        <h3>Skill Map</h3><p>Pick a tool and see where it was actually used — no percentage bars, no invented expertise.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+      <button type="button" class="room reveal d1" data-room="proof" aria-expanded="false">
+        <span class="room-num">05</span><span class="room-state">Locked</span>
+        <h3>Proof, Live</h3><p>Real GitHub numbers fetched, not typed — and a terminal you can ask directly.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+      <button type="button" class="room reveal d2" data-room="journey" aria-expanded="false">
+        <span class="room-num">06</span><span class="room-state">Locked</span>
+        <h3>Journey &amp; Contact</h3><p>Training, mentorship, the degree — and the door to work with me at the end.</p>
+        <span class="room-enter">Enter room →</span>
+      </button>
+    </div>
+    <p class="mission-done" id="mission-done" hidden>✦ All six rooms explored. You have seen the systems, the work and the proof — the last door is <a href="#contact">contact</a>.</p>
   </div>
 </section>
 <section class="section" id="about">
@@ -888,5 +965,98 @@
 })();
 </script>
 
+
+<script id="explore-script">
+(function(){
+  "use strict";
+  var ROOMS = [
+    {id:"about",   sections:["about"],              title:"Who am I?"},
+    {id:"lab",     sections:["lab"],                title:"The AI Lab"},
+    {id:"work",    sections:["work"],               title:"Selected Work"},
+    {id:"skills",  sections:["skills"],             title:"Skill Map"},
+    {id:"proof",   sections:["dashboard","terminal"],title:"Proof, Live"},
+    {id:"journey", sections:["experience","contact"],title:"Journey & Contact"}
+  ];
+  var explored = {};
+  var sectionRoom = {};
+  ROOMS.forEach(function(r){ r.sections.forEach(function(s){ sectionRoom[s]=r.id; }); });
+
+  function el(id){ return document.getElementById(id); }
+  ROOMS.forEach(function(r){ r.sections.forEach(function(s){ var n=el(s); if(n) n.classList.add("gated-hidden"); }); });
+
+  function updateProgress(){
+    var n = Object.keys(explored).length;
+    el("mission-count").textContent = "Explored " + n + " / " + ROOMS.length + " rooms";
+    el("mission-bar-fill").style.width = (n/ROOMS.length*100) + "%";
+    el("mission-done").hidden = n < ROOMS.length;
+    var next = ROOMS.find(function(r){ return !explored[r.id]; });
+    document.querySelectorAll(".room").forEach(function(card){
+      card.classList.toggle("next-up", !!next && card.dataset.room === next.id);
+    });
+  }
+
+  function addNextDoor(room){
+    var next = ROOMS.find(function(r){ return !explored[r.id]; });
+    var last = el(room.sections[room.sections.length-1]);
+    if(!last || last.querySelector(".next-door")) return;
+    var wrap = document.createElement("div"); wrap.className = "next-door";
+    var btn = document.createElement("button"); btn.type = "button";
+    btn.textContent = next ? ("Next room: " + next.title + " →") : "Back to the mission map ↑";
+    btn.addEventListener("click", function(){
+      if(next) enterRoom(next.id, true);
+      else el("explore").scrollIntoView({behavior:"smooth"});
+    });
+    wrap.appendChild(btn); last.appendChild(wrap);
+  }
+
+  function enterRoom(id, scroll){
+    var room = ROOMS.find(function(r){ return r.id===id; });
+    if(!room) return;
+    var first = !explored[id];
+    explored[id] = true;
+    room.sections.forEach(function(s){
+      var n = el(s); if(!n) return;
+      n.classList.remove("gated-hidden");
+      if(first){ n.classList.remove("room-reveal"); void n.offsetWidth; n.classList.add("room-reveal"); }
+    });
+    var card = document.querySelector('.room[data-room="'+id+'"]');
+    if(card){
+      card.classList.add("explored"); card.setAttribute("aria-expanded","true");
+      card.querySelector(".room-state").textContent = "Explored ✓";
+      card.querySelector(".room-enter").textContent = "Enter again →";
+    }
+    updateProgress(); addNextDoor(room);
+    if(scroll){
+      var target = el(room.sections[0]);
+      if(target) target.scrollIntoView({behavior:"smooth"});
+    }
+  }
+
+  document.querySelectorAll(".room").forEach(function(card){
+    card.addEventListener("click", function(){ enterRoom(card.dataset.room, true); });
+  });
+
+  el("view-all").addEventListener("click", function(){
+    ROOMS.forEach(function(r){ enterRoom(r.id, false); });
+    el("about").scrollIntoView({behavior:"smooth"});
+  });
+
+  /* any in-page link to a gated section opens its room first */
+  document.addEventListener("click", function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id = a.getAttribute("href").slice(1);
+    if(sectionRoom[id]) enterRoom(sectionRoom[id], false);
+    if(id === "lead-demo") enterRoom("lab", false);
+    if(id === "edupilot") enterRoom("work", false);
+  });
+
+  /* arriving with a hash opens that room directly */
+  var hash = location.hash.slice(1);
+  if(sectionRoom[hash]) enterRoom(sectionRoom[hash], false);
+  if(hash === "lead-demo") enterRoom("lab", false);
+  updateProgress();
+})();
+</script>
 </body>
 </html>
